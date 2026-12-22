@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Tarefas
+Comment=As tarefas do Google Tasks
+Exec=sh -c '"$HOME/.local/bin/noctalia" msg tarefas-open'
+Icon=org.gnome.Todo
+Terminal=false
+Categories=Office;ProjectManagement;Utility;
+StartupWMClass=norvald-tarefas
+Keywords=tarefas;todo;lista;tasks;
