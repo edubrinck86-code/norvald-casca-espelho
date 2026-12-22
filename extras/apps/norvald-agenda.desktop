@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Agenda
+Comment=Compromissos da semana, do dia e do mês
+Exec=noctalia msg agenda-open
+Icon=x-office-calendar
+Categories=Office;Calendar;
+StartupWMClass=norvald-agenda
