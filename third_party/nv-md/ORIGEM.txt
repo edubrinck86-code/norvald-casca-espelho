@@ -1,0 +1,3 @@
+nv-md (markdown do Norvald), licença MIT (ver LICENSE).
+Cópia de norvald-editor/nv-md, interface versão 1, commit 3fd159e (22/12/2026).
+Só a análise: não tem GTK nem disco. Não editar aqui; mudar na origem e copiar de novo.
