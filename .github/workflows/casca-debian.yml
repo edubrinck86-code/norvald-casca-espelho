@@ -1,0 +1,70 @@
+# Norvald OS (22/12/2026): compila e testa a casca no mesmo Debian 13 do Mac, que não aguenta o calor da compilação.
+# Só roda no espelho público (minutos de graça); no repositório privado o passo é pulado.
+name: Casca Debian
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: casca-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  casca:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    container: debian:trixie
+    env:
+      CCACHE_DIR: ${{ github.workspace }}/.ccache
+      CCACHE_MAXSIZE: 800M
+    steps:
+      - name: Dependências
+        run: |
+          echo 'deb http://deb.debian.org/debian trixie-backports main' > /etc/apt/sources.list.d/bpo.list
+          apt-get update -q
+          apt-get install -qy --no-install-recommends git ca-certificates zstd g++ meson ninja-build pkg-config ccache \
+            libcairo2-dev libcurl4-gnutls-dev libegl-dev libfontconfig-dev libfreetype-dev libglib2.0-dev libgles-dev \
+            libharfbuzz-dev libical-dev libjemalloc-dev libjxl-dev libmd4c-dev libpam0g-dev libpango1.0-dev \
+            libpipewire-0.3-dev libpolkit-agent-1-dev libpolkit-gobject-1-dev libqalculate-dev librsvg2-dev \
+            libsdbus-c++-dev libsecret-1-dev libsndfile1-dev libsodium-dev libtomlplusplus-dev libwayland-dev \
+            libwebp-dev libwireplumber-0.5-dev libxkbcommon-dev libxml2-dev libstb-dev nlohmann-json3-dev \
+            fonts-noto-core locales tzdata dbus
+          apt-get install -qy -t trixie-backports wayland-protocols
+          localedef -i pt_BR -f UTF-8 pt_BR.UTF-8
+      - uses: actions/checkout@v6
+      - name: Dono do diretório para o git
+        run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+      - name: Recuperar ccache
+        uses: actions/cache/restore@v4
+        with:
+          path: .ccache
+          key: casca-${{ github.sha }}
+          restore-keys: casca-
+      - name: Configurar
+        run: meson setup build-wf -Dbuildtype=release -Dcpp_std=c++23 -Dtests=enabled
+      - name: Compilar
+        run: ninja -C build-wf -k 0
+      - name: Guardar ccache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .ccache
+          key: casca-${{ github.sha }}
+      - name: Binário
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: noctalia
+          path: |
+            build-wf/noctalia
+            build-wf/noctalia-pam-helper
+          retention-days: 7
+      - name: Testes
+        run: meson test -C build-wf --no-rebuild --print-errorlogs
+      - name: ccache
+        if: always()
+        run: ccache -s
