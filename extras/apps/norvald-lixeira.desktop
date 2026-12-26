@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Lixeira
+Comment=O que você apagou no Arquivos, com volta
+Exec=sh -c '"$HOME/.local/bin/noctalia" msg arquivos-open lixeira:'
+Icon=user-trash
+Terminal=false
+Categories=System;
+Keywords=lixo;apagados;restaurar;
