@@ -25,11 +25,13 @@ jobs:
       - name: Compilar
         run: |
           cd fonte
-          meson setup b --prefix=/usr/local -Dbuildtype=release -Dtests=enabled
+          meson setup b --prefix=/usr/local -Dbuildtype=release -Dtests=disabled
           ninja -C b
           DESTDIR=$PWD/../saida meson install -C b --no-rebuild
           tar czf ../luciole.tgz -C ../saida .
       - uses: actions/upload-artifact@v4
         with: {name: luciole, path: luciole.tgz, retention-days: 7}
       - name: Testes deles
-        run: meson test -C fonte/b --no-rebuild --print-errorlogs
+        run: |
+          cd fonte && meson setup bt -Dbuildtype=debugoptimized -Dtests=enabled && (ninja -k 0 -C bt || true)
+          meson test -C bt --no-rebuild --print-errorlogs
