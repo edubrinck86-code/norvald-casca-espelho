@@ -1,0 +1,35 @@
+# Compila o Luciole oficial, sem mudança nossa, no mesmo Debian 13 do Mac.
+name: Luciole puro
+on: {push: {branches: [luciole]}}
+permissions: {contents: read}
+jobs:
+  luciole:
+    runs-on: ubuntu-latest
+    container: debian:trixie
+    steps:
+      - name: Dependências
+        run: |
+          echo 'deb http://deb.debian.org/debian testing main' > /etc/apt/sources.list.d/testing.list
+          printf 'Package: *\nPin: release a=testing\nPin-Priority: 50\n\nPackage: wayland-protocols\nPin: release a=testing\nPin-Priority: 900\n' > /etc/apt/preferences.d/so-protocolos
+          apt-get update -q
+          apt-get install -qy --no-install-recommends git ca-certificates g++ meson ninja-build pkg-config \
+            libwayland-dev libwayland-bin libegl-dev libgles-dev libglib2.0-dev libfreetype-dev libfontconfig-dev libcairo2-dev \
+            libpango1.0-dev libharfbuzz-dev libxkbcommon-dev libgdk-pixbuf-2.0-dev librsvg2-dev libpng-dev libarchive-dev \
+            liblzma-dev libacl1-dev libtomlplusplus-dev nlohmann-json3-dev libstb-dev libcurl4-gnutls-dev libxml2-dev libwebp-dev \
+            libmd4c-dev libjemalloc-dev libjxl-dev libsdbus-c++-dev wayland-protocols fonts-noto-core shared-mime-info
+          dpkg -l wayland-protocols libwayland-client0 libc6 | tail -3
+      - name: Fonte oficial, no commit conferido
+        run: |
+          git clone -q --depth 1 -b v1.3.0 https://github.com/noctalia-dev/luciole fonte
+          test "$(git -C fonte rev-parse HEAD)" = 36ce1a3913c47397f4da41cc68fe0b720d3ade15
+      - name: Compilar
+        run: |
+          cd fonte
+          meson setup b --prefix=/usr/local -Dbuildtype=release -Dtests=enabled
+          ninja -C b
+          DESTDIR=$PWD/../saida meson install -C b --no-rebuild
+          tar czf ../luciole.tgz -C ../saida .
+      - uses: actions/upload-artifact@v4
+        with: {name: luciole, path: luciole.tgz, retention-days: 7}
+      - name: Testes deles
+        run: meson test -C fonte/b --no-rebuild --print-errorlogs
