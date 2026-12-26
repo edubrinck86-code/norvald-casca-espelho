@@ -1,0 +1,50 @@
+#pragma once
+
+// 25/12/2026 (Eduardo escolheu "uma por vez"): medidas da ilha espiada. Cada assunto tem o seu tamanho e a ilha cresce o
+// que ele pede; a superfície tem o tamanho do maior e só o corpo muda.
+
+#include <algorithm>
+#include <cstdint>
+
+namespace norvald::ilha {
+
+  enum class Pagina : std::uint8_t { Aviso, Tocando, Proximo, Dia };
+
+  struct Tamanho {
+    float largura = 0.0F;
+    float altura = 0.0F;
+  };
+
+  inline constexpr float kAlturaPilula = 32.0F; // a da barra
+  inline constexpr float kFolgaLeito = 3.0F;    // da beira da pílula até a peça que sobe
+  inline constexpr float kTeclaIcone = 24.0F;
+  inline constexpr float kLarguraPilula = 300.0F; // medida ao vivo, com os ícones; é de onde os painéis nascem
+  inline constexpr float kTopoPagina = 20.0F;     // 25/12 (ele): abre abaixo da pílula, sem cobri-la; a hora não se repete
+  inline constexpr float kMargem = 22.0F;
+  inline constexpr float kPassoPagina = 460.0F; // quanto uma página anda ao dar lugar à outra
+  inline constexpr float kCapa = 88.0F;
+
+  constexpr Tamanho tamanhoDaPagina(Pagina p, bool comAcoes = false) {
+    switch (p) {
+    case Pagina::Aviso: return {470.0F, comAcoes ? 148.0F : 102.0F};
+    case Pagina::Tocando: return {560.0F, 144.0F};
+    case Pagina::Proximo: return {410.0F, 134.0F};
+    case Pagina::Dia: break;
+    }
+    return {410.0F, 188.0F};
+  }
+
+  inline constexpr Tamanho kMaior{560.0F, 188.0F};
+
+  // entre duas páginas o tamanho também fica entre as duas; a mola passa um pouco dos dois lados
+  constexpr Tamanho entre(Tamanho a, Tamanho b, float t) {
+    return {a.largura + (b.largura - a.largura) * t, a.altura + (b.altura - a.altura) * t};
+  }
+
+  // 1 no lugar, 0 quando a página já saiu
+  constexpr float opacidadeDaPagina(float distancia) {
+    const float d = distancia < 0.0F ? -distancia : distancia;
+    return std::clamp(1.0F - d * 1.15F, 0.0F, 1.0F);
+  }
+
+} // namespace norvald::ilha
