@@ -16,7 +16,7 @@ jobs:
             libwayland-dev libwayland-bin libegl-dev libgles-dev libglib2.0-dev libfreetype-dev libfontconfig-dev libcairo2-dev \
             libpango1.0-dev libharfbuzz-dev libxkbcommon-dev libgdk-pixbuf-2.0-dev librsvg2-dev libpng-dev libarchive-dev \
             liblzma-dev libacl1-dev libtomlplusplus-dev nlohmann-json3-dev libstb-dev libcurl4-gnutls-dev libxml2-dev libwebp-dev \
-            libmd4c-dev libjemalloc-dev libjxl-dev libsdbus-c++-dev wayland-protocols fonts-noto-core shared-mime-info
+            libmd4c-dev libjemalloc-dev libjxl-dev libsdbus-c++-dev wayland-protocols fonts-noto-core shared-mime-info dbus-daemon dbus
           dpkg -l wayland-protocols libwayland-client0 libc6 | tail -3
       - name: Fonte oficial, no commit conferido
         run: |
