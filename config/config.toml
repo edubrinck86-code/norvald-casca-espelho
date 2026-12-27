@@ -1,0 +1,198 @@
+# Norvald OS no Umbriel (27/12/2026). Traduzido do wayfire.ini: mesmos atalhos (casam com /etc/keyd/default.conf),
+# mesmo encaixe, mesma barra. Conferir com: umbriel config validate. Muda ao salvar.
+
+[general]
+autostart = [
+  "sh -c '[ -f \"$HOME/.cache/noctalia.log\" ] && mv -f \"$HOME/.cache/noctalia.log\" \"$HOME/.cache/noctalia.anterior.log\"; exec \"$HOME/.local/bin/noctalia\" >\"$HOME/.cache/noctalia.log\" 2>&1'",
+  "sh -c 'sleep 3; exec systemd-run --user --scope --quiet --collect claude-desktop'",
+]
+show_cheatsheet = false   # a colinha é a da casca
+focus_on_activate = true  # clicar no aviso traz a janela
+
+# ── telas ─────────────────────────────────────────────────────────────────────
+# A externa é a principal: o cursor nasce nela. A do Mac fica longe no mapa e só repete a principal
+# (norvald-espelho.service); sozinha, sem o cabo, volta a ser uma tela comum.
+[output.HDMI-A-2]
+mode = "1920x1080@60"
+position = [0, 0]
+scale = 1.0
+focus_at_startup = true
+workspaces = 16
+workspace_axis = "horizontal"
+
+[output.eDP-1]
+mode = "2560x1600"
+position = [5000, 2880]
+scale = 2.0
+workspaces = "dynamic"
+workspace_axis = "horizontal"
+
+# ── entrada ───────────────────────────────────────────────────────────────────
+[input.keyboard]
+layout = "norvald"
+
+[input.touchpad]
+tap = true
+natural_scroll = true
+disable_while_typing = true
+disable_on_external_mouse = false
+
+[input.mouse]
+natural_scroll = true
+
+[input.touchpad.gestures.three_finger]
+up = "overview"
+down = "overview"
+left = "workspaces"
+right = "workspaces"
+
+[input.touchpad.gestures.four_finger]
+up = "overview_spread"
+down = "none"
+left = "none"
+right = "none"
+
+# ── janelas soltas, com encaixe nas bordas ────────────────────────────────────
+[layout]
+mode = "stacking"
+gap = 0
+
+[layout.stacking]
+drop_zones = true
+
+[layout.stacking.drop_zone_actions]
+top = "maximize"
+bottom = "none"
+
+# ── aparência ─────────────────────────────────────────────────────────────────
+[appearance]
+border_width = 1
+corner_radius = 12
+drag_opacity = 1.0
+
+[appearance.title_bar]
+mode = "on"
+height = 30
+font = "IBM Plex Sans 10"
+title_align = "center"
+button_position = "right"
+buttons = ["minimize", "maximize", "close"]
+button_size = 22
+button_gap = 6
+button_corner_radius = 6
+button_glyph = "always"
+button_glyph_size = 9
+button_glyph_stroke = 1.25
+button_background = false
+
+[appearance.blur]
+enabled = true
+optimized = true
+passes = 3
+radius = 5
+noise = 0.0
+brightness = 1.0
+contrast = 1.0
+saturation = 1.0
+
+[colors]
+background = "#101915F2"
+text_primary = "#E2D2BAFF"
+text_muted = "#E2D2BA99"
+accent_primary = "#B87B4BFF"
+accent_secondary = "#B87B4BFF"
+insert_hint = "#E2D2BA40"
+backdrop = "#0B100DFF"
+
+[colors.border]
+focused = "#B87B4B99"
+unfocused = "#E2D2BA1F"
+
+[colors.title_bar]
+background = "#101915B8"
+background_unfocused = "#101915B8"
+text = "#E2D2BAFF"
+text_unfocused = "#E2D2BA99"
+close_glyph = "#E2D2BA9E"
+close_glyph_hover = "#D98A8AFF"
+maximize_glyph = "#E2D2BA9E"
+maximize_glyph_hover = "#E2D2BAFF"
+minimize_glyph = "#E2D2BA9E"
+minimize_glyph_hover = "#E2D2BAFF"
+
+[overview]
+zoom = 0.4
+titles = true
+close_buttons = true
+
+# ── vidro ─────────────────────────────────────────────────────────────────────
+[[window_rule]]
+blur = true
+
+# 26/12: Chrome fora do vidro (é opaco, e cada quadro de vídeo refazia o desfoque atrás)
+[[window_rule]]
+match.app_id = "[Cc]hrome"
+blur = false
+
+# a tela do Mac repetindo a principal: janela inteira nela, sem moldura e sem tirar o foco
+[[window_rule]]
+match.app_id = '^at\.yrlf\.wl_mirror$'
+default_output = "eDP-1"
+default_fullscreen = true
+default_focused = false
+blur = false
+title_bar = "off"
+border_width = 0
+corner_radius = 0
+shadow = false
+
+[[layer_rule]]
+match.namespace = '^(noctalia-(bar-.*|notification|dock|panel|attached-panel|osd|window-switcher|encaixe|desktop-widget-.*)|norvald_borda_lateral)$'
+blur = true
+blur_ignore_alpha = 0.2
+blur_popups = true
+
+# o que abre por cima das janelas desfoca o que está atrás de verdade
+[[layer_rule]]
+match.namespace = '^(noctalia-(notification|dock|panel|attached-panel|osd|window-switcher|encaixe)|norvald_borda_lateral)$'
+blur_optimized = false
+
+# ── atalhos ───────────────────────────────────────────────────────────────────
+[keybinds]
+"Super+Space" = { action = "spawn sh -c '$HOME/.local/bin/noctalia msg panel-toggle lancador'", repeat = false }
+"Super+E" = { action = "spawn luciole", repeat = false }
+"Super+L" = { action = "spawn sh -c '$HOME/.local/bin/noctalia msg session lock'", repeat = false }
+"Super+Shift+3" = { action = "spawn sh -c '$HOME/.local/bin/noctalia msg screenshot-fullscreen'", repeat = false }
+"Super+Shift+4" = { action = "spawn sh -c '$HOME/.local/bin/noctalia msg screenshot-region'", repeat = false }
+"Print" = { action = "spawn sh -c '$HOME/.local/bin/noctalia msg screenshot-region'", repeat = false }
+"Super+Shift+5" = { action = "spawn sh -c '$HOME/.local/bin/noctalia msg panel-open central capture'", repeat = false }
+"Super+Alt+Escape" = { action = "spawn sh -c '$HOME/.local/bin/noctalia msg session-menu'", repeat = false }
+"XF86PowerOff" = { action = "spawn sh -c '$HOME/.local/bin/noctalia msg session-menu'", repeat = false }
+"Super+Return" = { action = "spawn foot", repeat = false }
+"Super+Slash" = { action = "spawn sh -c '$HOME/.local/bin/noctalia msg panel-toggle colinha'", repeat = false }
+"XF86AudioRaiseVolume" = { action = "spawn sh -c '$HOME/.local/bin/noctalia msg volume-up'", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn sh -c '$HOME/.local/bin/noctalia msg volume-down'", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn sh -c '$HOME/.local/bin/noctalia msg volume-mute'", allow_when_locked = true, repeat = false }
+"XF86MonBrightnessUp" = { action = "spawn sh -c '$HOME/.local/bin/noctalia msg brightness-up'", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn sh -c '$HOME/.local/bin/noctalia msg brightness-down'", allow_when_locked = true }
+# janelas
+"Alt+F4" = { action = "window-close", repeat = false }
+"Alt+Tab" = "spawn sh -c '$HOME/.local/bin/noctalia msg window-switcher'"
+"Super+H" = { action = "window-minimize", repeat = false }
+"Super+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Super+P" = { action = "window-toggle-pinned", repeat = false }
+"Super+Left" = { action = "window-set-region left", repeat = false }
+"Super+Right" = { action = "window-set-region right", repeat = false }
+"Super+Up" = { action = "window-toggle-maximize", repeat = false }
+"Super+Down" = { action = "window-clear-region", repeat = false }
+"Alt+BracketLeft" = { action = "window-set-region left", repeat = false }
+"Alt+BracketRight" = { action = "window-set-region right", repeat = false }
+"Alt+Equal" = { action = "window-toggle-maximize", repeat = false }
+"Super+Shift+Left" = { action = "window-move-to-output-left", repeat = false }
+"Super+Shift+Right" = { action = "window-move-to-output-right", repeat = false }
+# espaços
+"Ctrl+Alt+Left" = "workspace-previous"
+"Ctrl+Alt+Right" = "workspace-next"
+"Ctrl+Alt+Shift+Left" = "window-move-to-workspace-previous"
+"Ctrl+Alt+Shift+Right" = "window-move-to-workspace-next"
+"Super+Tab" = { action = "overview-toggle", repeat = false }

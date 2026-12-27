@@ -26,12 +26,14 @@ jobs:
           bash pegar.sh $F/mesa/libdrm.git e984d448b8b17aab853369e6c203e53719f46de1 drm &
           bash pegar.sh $F/emersion/libdisplay-info.git 47a5590e9c4eb35d67651b8c05a55f1a48259329 di &
           bash pegar.sh $F/libinput/libinput.git 74f1325624e7437df548821a3754b58c5e9d243d li &
+          bash pegar.sh $F/pixman/pixman.git 9cc163c9da0fb4da430641715313d95a6ec466d9 pix &
           git clone -q --depth 1 -b 0.20.3 $F/wlroots/wlroots.git wlr &
           bash pegar.sh https://github.com/noctalia-dev/umbriel.git 612abd99c7713c36c07567bd1126533b5c75dc48 umb &
           wait; git -C wlr rev-parse HEAD | grep ^4748d7d6088b
           export PKG_CONFIG_PATH=$P/lib/pkgconfig:$P/share/pkgconfig LDFLAGS="-Wl,-rpath,$P/lib -Wl,--disable-new-dtags" CC_LD=mold CXX_LD=mold
           c() { d=$1; shift; meson setup $d/b $d --prefix=$P --libdir=lib --buildtype=release -Dwrap_mode=nodownload "$@" >$d.log 2>&1 && ninja -C $d/b install >>$d.log 2>&1 || { tail -40 $d.log; exit 1; }; echo "ok $d"; }
           c wp -Dtests=false
+          c pix -Dtests=disabled -Ddemos=disabled -Dgtk=disabled -Dopenmp=disabled
           c drm -Dtests=false -Dman-pages=disabled -Dvalgrind=disabled -Dcairo-tests=disabled
           c di
           c li -Dtests=false -Ddocumentation=false -Ddebug-gui=false -Dudev-dir=$P/lib/udev
@@ -49,7 +51,7 @@ jobs:
         run: |
           DESTDIR=$PWD/raiz meson install -C umb/b --no-rebuild >/dev/null
           mkdir -p raiz$P/lib raiz/usr/bin raiz/usr/share/wayland-sessions raiz/usr/lib/systemd raiz/usr/share/doc/norvald-umbriel
-          for l in drm drm_intel drm_amdgpu drm_radeon drm_nouveau display-info input wlroots; do cp -a $P/lib/lib$l*.so* raiz$P/lib/ 2>/dev/null || true; done
+          for l in pixman-1 drm drm_intel drm_amdgpu drm_radeon drm_nouveau display-info input wlroots; do cp -a $P/lib/lib$l*.so* raiz$P/lib/ 2>/dev/null || true; done
           for l in server client cursor egl; do cp -a /usr/lib/x86_64-linux-gnu/libwayland-$l.so.* raiz$P/lib/; done
           mkdir -p raiz$P/share; cp -a $P/share/libinput $P/share/libdrm raiz$P/share/ 2>/dev/null || true
           for b in umbriel start-umbriel start-umbriel-desktop; do [ -e raiz$P/bin/$b ] && ln -s $P/bin/$b raiz/usr/bin/$b; done
@@ -98,8 +100,10 @@ jobs:
     steps:
       - name: dependencias
         run: |
+          echo 'deb http://deb.debian.org/debian trixie-backports main' > /etc/apt/sources.list.d/b.list
           apt-get update -q
-          apt-get install -qy --no-install-recommends build-essential dpkg-dev file git ca-certificates meson ninja-build pkgconf mold libwayland-dev libwayland-bin libegl-dev libgles-dev \
+          apt-get install -qy --no-install-recommends -t trixie-backports libwayland-dev libwayland-bin
+          apt-get install -qy --no-install-recommends build-essential dpkg-dev file git ca-certificates meson ninja-build pkgconf mold libegl-dev libgles-dev \
             libfreetype-dev libfontconfig-dev libcairo2-dev libpango1.0-dev libharfbuzz-dev libxkbcommon-dev libglib2.0-dev libgdk-pixbuf-2.0-dev librsvg2-dev libpng-dev \
             libtomlplusplus-dev libacl1-dev libarchive-dev liblzma-dev libcurl4-openssl-dev libxml2-dev nlohmann-json3-dev libstb-dev shared-mime-info gvfs dbus adwaita-icon-theme \
             gsettings-desktop-schemas fonts-dejavu-core fonts-noto-core ffmpegthumbnailer poppler-utils 7zip bat python3 webp-pixbuf-loader
@@ -107,7 +111,7 @@ jobs:
       - name: luciole
         run: |
           bash pegar.sh https://gitlab.freedesktop.org/wayland/wayland-protocols.git ee78491a237eaff9389a0ccf8680521d074407d3 wp
-          meson setup wp/b wp --prefix=/usr/local -Dtests=false >/dev/null; ninja -C wp/b install >/dev/null
+          meson setup wp/b wp --prefix=/usr/local -Dtests=false; ninja -C wp/b install
           bash pegar.sh https://github.com/noctalia-dev/luciole.git 36ce1a3913c47397f4da41cc68fe0b720d3ade15 l
           export PKG_CONFIG_PATH=/usr/local/share/pkgconfig CC_LD=mold CXX_LD=mold
           meson setup l/b l --prefix=/usr --libexecdir=libexec --buildtype=release -Dtests=enabled -Dbuild_revision=norvald1; ninja -C l/b
