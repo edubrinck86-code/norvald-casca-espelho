@@ -37,7 +37,7 @@ jobs:
           c drm -Dtests=false -Dman-pages=disabled -Dvalgrind=disabled -Dcairo-tests=disabled
           c di
           c li -Dtests=false -Ddocumentation=false -Ddebug-gui=false -Dudev-dir=$P/lib/udev
-          c wlr -Dexamples=false -Dxwayland=enabled -Dbackends=drm,libinput,x11 -Drenderers=gles2 -Dsession=enabled
+          c wlr -Dwerror=false -Dexamples=false -Dxwayland=enabled -Dbackends=drm,libinput,x11 -Drenderers=gles2 -Dsession=enabled
       - name: umbriel
         run: |
           export PKG_CONFIG_PATH=$P/lib/pkgconfig:$P/share/pkgconfig LDFLAGS="-Wl,-rpath,$P/lib -Wl,--disable-new-dtags" CC_LD=mold CXX_LD=mold
