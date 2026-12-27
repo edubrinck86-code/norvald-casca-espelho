@@ -1,0 +1,3 @@
+[D-BUS Service]
+Name=br.com.norvald.Tarefas
+Exec=/usr/bin/norvald-tarefas --chamado

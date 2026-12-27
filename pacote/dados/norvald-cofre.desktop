@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Cofre
+Comment=Senhas, códigos e chaves, guardados neste computador
+Exec=norvald-cofre
+Icon=norvald-cofre
+Terminal=false
+StartupNotify=true
+StartupWMClass=norvald-cofre
+Categories=Utility;Security;
+Keywords=cofre;senha;chave;código;

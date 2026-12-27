@@ -1,0 +1,13 @@
+# Só na sessão do Umbriel: na do Wayfire a casca ainda faz este papel (27/12/2026).
+[Unit]
+Description=Norvald: Cofre (pedidos dos programas)
+PartOf=umbriel-session.target
+After=umbriel.service
+
+[Service]
+ExecStart=/usr/bin/norvald-cofre --fundo
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=umbriel-session.target

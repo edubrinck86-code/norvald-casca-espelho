@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Agenda
+Comment=Compromissos da semana, do dia e do mês
+Exec=norvald-agenda
+Icon=norvald-agenda
+Terminal=false
+StartupNotify=true
+StartupWMClass=norvald-agenda
+Categories=Office;Calendar;
+Keywords=agenda;compromisso;calendário;reunião;

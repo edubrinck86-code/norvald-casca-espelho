@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Tarefas
+Comment=As tarefas do Google Tasks
+Exec=norvald-tarefas
+Icon=norvald-tarefas
+Terminal=false
+StartupNotify=true
+StartupWMClass=norvald-tarefas
+Categories=Office;ProjectManagement;
+Keywords=tarefas;todo;lista;tasks;
