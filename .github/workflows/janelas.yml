@@ -1,4 +1,4 @@
-name: janelas
+name: umbriel
 on: [push]
 permissions: { contents: read }
 jobs:
@@ -63,66 +63,3 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: umbriel, path: saida/*.deb }
 
-  portal:
-    runs-on: ubuntu-latest
-    defaults: { run: { shell: bash } }
-    container: debian:trixie
-    env: { DEBIAN_FRONTEND: noninteractive }
-    steps:
-      - name: dependencias
-        run: |
-          apt-get update -q
-          apt-get install -qy --no-install-recommends build-essential dpkg-dev file git ca-certificates meson ninja-build pkgconf mold libsdbus-c++-dev libsdbus-c++-bin libpipewire-0.3-dev \
-            libwayland-dev libwayland-bin wayland-protocols libdrm-dev libgbm-dev libcairo2-dev libtomlplusplus-dev nlohmann-json3-dev libegl-dev libgles-dev libfreetype-dev libfontconfig-dev \
-            libpango1.0-dev libharfbuzz-dev libxkbcommon-dev libglib2.0-dev libstb-dev libei-dev dbus fonts-dejavu-core
-      - uses: actions/checkout@v6
-      - name: portal
-        run: |
-          bash pegar.sh https://github.com/noctalia-dev/xdg-desktop-portal-umbriel.git dc36ea11c476aff7d25521b1f33c0f47949fcacf p
-          CC_LD=mold CXX_LD=mold meson setup p/b p --prefix=/usr --libexecdir=libexec --buildtype=release -Dtests=true; ninja -C p/b
-      - name: testes
-        continue-on-error: true
-        run: dbus-run-session -- meson test -C p/b --no-rebuild --print-errorlogs 2>&1 | tail -40; exit ${PIPESTATUS[0]}
-        shell: bash
-      - name: pacote
-        run: |
-          DESTDIR=$PWD/raiz meson install -C p/b --no-rebuild >/dev/null; mkdir -p raiz/usr/share/doc/norvald-portal-umbriel; cp p/LICENSE raiz/usr/share/doc/norvald-portal-umbriel/copyright
-          EXTRA='xdg-desktop-portal' bash empacotar.sh norvald-portal-umbriel 1.1.0-norvald1 raiz 'Portal do Umbriel: compartilhar tela, captura e atalhos (MIT)'
-          find raiz -name '*.portal' -o -name '*portals.conf' | xargs -r tail -n +1
-      - uses: actions/upload-artifact@v4
-        with: { name: portal, path: saida/*.deb }
-
-  luciole:
-    runs-on: ubuntu-latest
-    defaults: { run: { shell: bash } }
-    container: debian:trixie
-    env: { DEBIAN_FRONTEND: noninteractive }
-    steps:
-      - name: dependencias
-        run: |
-          echo 'deb http://deb.debian.org/debian trixie-backports main' > /etc/apt/sources.list.d/b.list
-          apt-get update -q
-          apt-get install -qy --no-install-recommends -t trixie-backports libwayland-dev libwayland-bin
-          apt-get install -qy --no-install-recommends build-essential dpkg-dev file git ca-certificates meson ninja-build pkgconf mold libegl-dev libgles-dev \
-            libfreetype-dev libfontconfig-dev libcairo2-dev libpango1.0-dev libharfbuzz-dev libxkbcommon-dev libglib2.0-dev libgdk-pixbuf-2.0-dev librsvg2-dev libpng-dev \
-            libtomlplusplus-dev libacl1-dev libarchive-dev liblzma-dev libcurl4-openssl-dev libxml2-dev nlohmann-json3-dev libstb-dev shared-mime-info gvfs dbus adwaita-icon-theme \
-            gsettings-desktop-schemas fonts-dejavu-core fonts-noto-core ffmpegthumbnailer poppler-utils 7zip bat python3 webp-pixbuf-loader
-      - uses: actions/checkout@v6
-      - name: luciole
-        run: |
-          bash pegar.sh https://gitlab.freedesktop.org/wayland/wayland-protocols.git ee78491a237eaff9389a0ccf8680521d074407d3 wp
-          meson setup wp/b wp --prefix=/usr/local -Dtests=false; ninja -C wp/b install
-          bash pegar.sh https://github.com/noctalia-dev/luciole.git 36ce1a3913c47397f4da41cc68fe0b720d3ade15 l
-          export PKG_CONFIG_PATH=/usr/local/share/pkgconfig CC_LD=mold CXX_LD=mold
-          meson setup l/b l --prefix=/usr --libexecdir=libexec --buildtype=release -Dtests=enabled -Dbuild_revision=norvald1; ninja -C l/b
-      - name: testes
-        continue-on-error: true
-        run: useradd -m t; chown -R t l; runuser -u t -- dbus-run-session -- meson test -C l/b --no-rebuild --print-errorlogs 2>&1 | tail -60; exit ${PIPESTATUS[0]}
-        shell: bash
-      - name: pacote
-        run: |
-          DESTDIR=$PWD/raiz meson install -C l/b --no-rebuild >/dev/null; mkdir -p raiz/usr/share/doc/luciole; cp l/LICENSE raiz/usr/share/doc/luciole/copyright
-          EXTRA='shared-mime-info, gsettings-desktop-schemas, dconf-gsettings-backend, gvfs' bash empacotar.sh luciole 1.3.0-norvald1 raiz 'Luciole, gerenciador de arquivos do Noctalia (MIT)'
-          find raiz -name '*.portal' -o -name '*.desktop' -o -name '*.service' | xargs -r tail -n +1
-      - uses: actions/upload-artifact@v4
-        with: { name: luciole, path: saida/*.deb }
