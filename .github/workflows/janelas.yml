@@ -25,11 +25,8 @@ jobs:
       - name: noctalia
         run: |
           bash pegar.sh https://github.com/noctalia-dev/noctalia.git 102ad37c506cfa11607b041bb1f32e9c1cac1b36 n
-          CC_LD=mold CXX_LD=mold meson setup n/b n --prefix=/usr --buildtype=release -Dtests=enabled
+          CC_LD=mold CXX_LD=mold meson setup n/b n --prefix=/usr --buildtype=release -Dtests=disabled
           ninja -C n/b
-      - name: testes
-        continue-on-error: true
-        run: dbus-run-session -- meson test -C n/b --no-rebuild --print-errorlogs 2>&1 | tail -60; exit ${PIPESTATUS[0]}
       - name: pacote
         run: |
           DESTDIR=$PWD/raiz meson install -C n/b --no-rebuild >/dev/null; mkdir -p raiz/usr/share/doc/noctalia; cp n/LICENSE raiz/usr/share/doc/noctalia/copyright
@@ -37,3 +34,30 @@ jobs:
           find raiz -name '*.service' | xargs -r tail -n +1
       - uses: actions/upload-artifact@v4
         with: { name: noctalia, path: saida/*.deb }
+  testes:
+    runs-on: ubuntu-latest
+    defaults: { run: { shell: bash } }
+    container: debian:trixie
+    env: { DEBIAN_FRONTEND: noninteractive }
+    steps:
+      - name: dependencias
+        run: |
+          echo 'deb http://deb.debian.org/debian trixie-backports main' > /etc/apt/sources.list.d/bpo.list
+          apt-get update -q
+          apt-get install -qy --no-install-recommends git ca-certificates file dpkg-dev mold g++ meson ninja-build pkg-config \
+            libcairo2-dev libcurl4-gnutls-dev libegl-dev libfontconfig-dev libfreetype-dev libglib2.0-dev libgles-dev \
+            libharfbuzz-dev libical-dev libjemalloc-dev libjxl-dev libmd4c-dev libpam0g-dev libpango1.0-dev \
+            libpipewire-0.3-dev libpolkit-agent-1-dev libpolkit-gobject-1-dev libqalculate-dev librsvg2-dev \
+            libsdbus-c++-dev libsecret-1-dev libsndfile1-dev libsodium-dev libtomlplusplus-dev libwayland-dev \
+            libwebp-dev libwireplumber-0.5-dev libxkbcommon-dev libxml2-dev libstb-dev nlohmann-json3-dev \
+            fonts-noto-core locales tzdata dbus
+          apt-get install -qy -t trixie-backports wayland-protocols
+          localedef -i pt_BR -f UTF-8 pt_BR.UTF-8
+      - uses: actions/checkout@v6
+      - name: noctalia
+        run: |
+          bash pegar.sh https://github.com/noctalia-dev/noctalia.git 102ad37c506cfa11607b041bb1f32e9c1cac1b36 n
+          meson setup n/b n --prefix=/usr --buildtype=release -Dtests=enabled
+          ninja -C n/b
+      - name: testes
+        run: dbus-run-session -- meson test -C n/b --no-rebuild --print-errorlogs 2>&1 | tail -60; exit ${PIPESTATUS[0]}

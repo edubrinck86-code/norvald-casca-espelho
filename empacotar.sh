@@ -7,6 +7,14 @@ mapfile -t bins < <(find "$raiz" -type f \( -perm /111 -o -name '*.so*' \) -exec
 strip --strip-unneeded "${bins[@]}"
 deps=$(cd /tmp/dep && dpkg-shlibdeps -O --ignore-missing-info ${propria:+-l"$raiz$propria"} "${bins[@]}" 2>/tmp/dep/aviso | sed -n 's/^shlibs:Depends=//p')
 grep -iE 'error|not found' /tmp/dep/aviso || true
+# o que vai dentro do pacote não é pedido ao sistema (27/12/2026: pedia uma libwayland que o Debian 13 não tem)
+if [ -n "$propria" ]; then
+  for so in $(for l in "$raiz$propria"/*.so*; do objdump -p "$l" 2>/dev/null | awk '/SONAME/{print $2}'; done | sort -u); do
+    for p in $(dpkg -S "*/$so" 2>/dev/null | cut -d: -f1 | sort -u); do
+      deps=$(tr ',' '\n' <<<"$deps" | sed 's/^ *//' | awk -v p="$p" '$1!=p' | paste -sd, | sed 's/,/, /g')
+    done
+  done
+fi
 mkdir -p "$raiz/DEBIAN"
 cat > "$raiz/DEBIAN/control" <<C
 Package: $nome
