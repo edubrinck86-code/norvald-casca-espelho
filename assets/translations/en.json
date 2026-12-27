@@ -1,0 +1,3254 @@
+{
+  "about": {
+    "dialog": {
+      "title": "About Luciole"
+    },
+    "info": {
+      "build": "{type} build · {compiler}",
+      "build-revision": "{type} build · {revision} · {compiler}",
+      "tagline": "A smooth, native Wayland file manager",
+      "version": "Version {version}"
+    },
+    "link": {
+      "open-failed": "Could not open the link: {error}",
+      "report-issue": "Report an Issue",
+      "source-code": "Source Code",
+      "website": "Website"
+    }
+  },
+  "actions": {
+    "app": {
+      "about": "About Luciole",
+      "chooser-mode": "Not available while choosing files.",
+      "disk-usage": "Disk Usage",
+      "disk-usage-remote": "Disk Usage requires a local folder.",
+      "file-operations": "File Operations",
+      "keyboard-shortcuts": "Keyboard Shortcuts",
+      "settings": "Settings…"
+    },
+    "archive": {
+      "browse": "Browse Archive",
+      "compress": "Compress…",
+      "extract-here": "Extract Here",
+      "extract-to": "Extract To…",
+      "needs-one": "Select one archive to browse.",
+      "needs-readable": "Select readable native archives.",
+      "not-readable": "Archives require readable native items.",
+      "special-files": "Special files cannot be compressed."
+    },
+    "clipboard": {
+      "copy": "Copy",
+      "copy-folder-path": "Copy Folder Path",
+      "copy-folder-uri": "Copy Folder URI",
+      "copy-path": "Copy Path",
+      "copy-uri": "Copy URI",
+      "cut": "Cut",
+      "empty": "The clipboard has no files or image to paste.",
+      "image-not-local": "Images can only be pasted into folders on this computer.",
+      "paste": "Paste",
+      "unavailable": "The application clipboard is unavailable."
+    },
+    "create": {
+      "document": "New Document",
+      "empty-file": "Empty File…",
+      "folder": "New Folder…",
+      "link": "Create Link…"
+    },
+    "folder": {
+      "access-not-permitted": "Access to this folder is not permitted.",
+      "already-normal": "This folder is already open with normal access.",
+      "needs-local-idle": "Open a local folder and wait for file operations to finish.",
+      "needs-native": "Open an available native folder first.",
+      "needs-open": "Open a folder first.",
+      "needs-phone-storage": "Open a storage on the phone first.",
+      "needs-supported": "Open an available local, device or supported remote folder first.",
+      "normal-access": "Return to Normal Access",
+      "open-admin": "Open as Administrator",
+      "open-individually": "Open folders individually.",
+      "read-only": "The filesystem is read-only.",
+      "write-not-permitted": "Writing to this folder is not permitted."
+    },
+    "group": {
+      "by": "Group By",
+      "modified": "Date Modified",
+      "none": "None",
+      "unsupported-view": "Grouping is available in List and Grid views."
+    },
+    "menu": {
+      "add-heading": "Add Heading…",
+      "add-separator": "Add Separator Below",
+      "change-icon": "Change Icon…",
+      "close-pane": "Close Pane",
+      "close-window": "Close Window",
+      "copy-location": "Copy Location",
+      "copy-other-pane": "Copy to Other Pane",
+      "empty-trash": "Empty Trash…",
+      "hide-network": "Hide Network",
+      "hide-recent": "Hide Recent",
+      "move-down": "Move Down",
+      "move-left": "Move Left",
+      "move-other-pane": "Move to Other Pane",
+      "move-right": "Move Right",
+      "move-up": "Move Up",
+      "new-folder-button": "New Folder Button",
+      "new-pane": "New Pane",
+      "new-tab": "New Tab",
+      "new-window": "New Window",
+      "open-in": "Open In",
+      "other-pane": "Other Pane",
+      "parent-folder-button": "Parent Folder Button",
+      "paste-into-folder": "Paste into Folder",
+      "path": "Path",
+      "pin-missing": "This pin is no longer available.",
+      "remove-heading": "Remove Heading",
+      "remove-separator": "Remove Separator",
+      "rename": "Rename…",
+      "rename-heading": "Rename Heading…",
+      "rename-place": "Rename Place…",
+      "reset-button-order": "Reset Button Order",
+      "reset-column-order": "Reset Column Order",
+      "reset-column-visibility": "Reset Column Visibility",
+      "reset-column-width": "Reset Column Width",
+      "reset-column-widths": "Reset All Column Widths",
+      "search-field": "Search Field",
+      "separator-missing": "This separator is no longer available.",
+      "show-all-columns": "Show All Columns",
+      "sibling-folders": "Sibling Folders",
+      "siblings-empty": "No sibling folders",
+      "siblings-loading": "Loading folders…",
+      "siblings-truncated": "First 256 folders; open parent for all",
+      "siblings-unavailable": "Folders unavailable",
+      "sidebar-button": "Sidebar Button",
+      "sort": "Sort",
+      "sort-button": "Sort Button",
+      "split-view": "Split View",
+      "targets-changed": "The folder or targets changed. Open the menu again.",
+      "unpin": "Unpin",
+      "view-switch": "View Switch"
+    },
+    "navigation": {
+      "edit-location": "Edit Location",
+      "home": "Home",
+      "no-next": "There is no next folder.",
+      "no-parent": "This location has no parent folder.",
+      "no-previous": "There is no previous folder.",
+      "not-loading": "Nothing is loading.",
+      "parent": "Parent Folder",
+      "refresh": "Refresh",
+      "search": "Search Files",
+      "stop": "Stop Loading"
+    },
+    "open": {
+      "containing-folder": "Show in Containing Folder",
+      "link-target": "Show Link Target",
+      "with": "Open With…"
+    },
+    "operation": {
+      "busy": "Another file operation is still finishing.",
+      "native-only": "This operation currently supports native files only.",
+      "provider-denied": "The provider does not permit this operation on every selected item.",
+      "redo-unavailable": "No file operation can be redone right now.",
+      "undo-unavailable": "No file operation can be undone right now."
+    },
+    "pattern": {
+      "empty": "Enter a pattern.",
+      "invalid": "Use a valid UTF-8 pattern of at most 256 bytes."
+    },
+    "pin": {
+      "already-pinned": "These folders are already pinned.",
+      "current-folder": "Pin This Folder to Sidebar",
+      "label": "Pin to Sidebar",
+      "not-pinnable": "This location cannot be pinned.",
+      "not-pinnable-items": "Only folders outside Trash can be pinned.",
+      "not-pinned": "These folders are not pinned.",
+      "reload": "Reload Pins",
+      "reload-required": "Reload valid pins before editing them, or wait for the save to finish.",
+      "remove": "Unpin",
+      "remove-current": "Unpin This Folder",
+      "saving": "Pins are being saved.",
+      "state-changed": "The pin state changed."
+    },
+    "preview": {
+      "label": "Preview",
+      "needs-one": "Select one item to preview.",
+      "show": "Show Preview"
+    },
+    "recent": {
+      "already-empty": "Recent is already empty.",
+      "clear": "Clear Recent…",
+      "files-only": "Recent only lists files. Show one in its folder to change it.",
+      "needs-open": "Open Recent first.",
+      "needs-selection": "Select recent items.",
+      "not-file": "This recent item no longer names a file.",
+      "remove": "Remove from Recent",
+      "updating": "The recent list is still being updated."
+    },
+    "rename": {
+      "batch-mixed-folders": "Batch rename requires identified items from one native folder.",
+      "batch-too-many": "Select at most 4096 items for batch rename.",
+      "label": "Rename…"
+    },
+    "run": {
+      "needs-program": "Select one program and wait for file operations to finish.",
+      "not-executable": "Allow executing this file in Properties first.",
+      "not-native": "Run requires a native program outside Trash.",
+      "program": "Run as a Program",
+      "terminal": "Run in Terminal",
+      "terminal-unsupported": "Run in Terminal requires xdg-terminal-exec and a program or script."
+    },
+    "scripts": {
+      "label": "Scripts",
+      "native-files-only": "Scripts currently accept native files outside Trash.",
+      "native-folder-only": "Scripts require a native folder outside Trash."
+    },
+    "selection": {
+      "all": "Select All",
+      "by-pattern": "Select by Pattern…",
+      "clear": "Clear Selection",
+      "invert": "Invert Selection",
+      "label": "Selection…",
+      "listing-unavailable": "The listing is not available for selection.",
+      "metadata-missing": "Item metadata is unavailable. Refresh and try again.",
+      "needs-accessible": "Select accessible local, device or supported remote files or folders outside Trash.",
+      "needs-item": "Select an item first.",
+      "needs-link": "Select one link.",
+      "needs-local-idle": "Select one local folder and wait for file operations to finish.",
+      "needs-native-folder": "Select one accessible native folder.",
+      "needs-native-one": "Select one native file, folder or symbolic link.",
+      "needs-one": "Select exactly one item.",
+      "needs-readable": "Select readable files or folders.",
+      "needs-supported": "Select local or supported remote files or folders.",
+      "no-items": "There are no visible items.",
+      "read-not-permitted": "Reading this item is not permitted.",
+      "single-choice": "Only one item can be chosen.",
+      "too-many": "Select at most 4096 native items from an available listing."
+    },
+    "sort": {
+      "ascending": "Ascending",
+      "descending": "Descending",
+      "folders-first": "Folders First",
+      "hidden-last": "Hidden Last",
+      "label": "Sort…"
+    },
+    "terminal": {
+      "not-native": "Terminals require a native folder.",
+      "open-here": "Open Terminal Here",
+      "open-in": "Open in Terminal",
+      "unavailable": "No terminal is available. Check Settings > General > Terminal."
+    },
+    "trash": {
+      "already-empty": "Trash is already empty.",
+      "delete-permanently": "Delete Permanently…",
+      "empty": "Empty Trash…",
+      "loading": "Wait until Trash has finished loading.",
+      "move": "Move to Trash",
+      "needs-deletable": "Select deletable items in a supported location.",
+      "needs-trashed": "Select items directly in Trash first.",
+      "origin-unavailable": "The original location is unavailable.",
+      "origin-unavailable-some": "The original location is unavailable for one or more selected items.",
+      "provider-denied": "These items cannot be changed by the Trash provider.",
+      "restore": "Restore",
+      "restore-first": "Restore this item before opening it.",
+      "show-origin": "Show Original Location",
+      "unavailable": "Trash is unavailable.",
+      "unavailable-busy": "Trash is unavailable or another operation is still finishing."
+    },
+    "view": {
+      "already-default": "This folder already uses the default view.",
+      "columns": "Column View",
+      "grid": "Grid View",
+      "list": "List View",
+      "per-folder-off": "Per-folder views are off in Settings.",
+      "show-hidden": "Show Hidden Files",
+      "show-sidebar": "Show Sidebar",
+      "use-default": "Use Default View for This Folder"
+    }
+  },
+  "app": {
+    "limit": {
+      "pages": "Browser page limit reached.",
+      "tabs": "Close a tab before opening another.",
+      "tabs-window": "Close a tab before opening another window."
+    },
+    "setup": {
+      "select-placeholder": "Select…"
+    },
+    "tab": {
+      "close-tooltip": "Close tab",
+      "new-tooltip": "New tab"
+    },
+    "tab-menu": {
+      "close": "Close Tab",
+      "duplicate": "Duplicate Tab",
+      "move-new-window": "Move Tab to New Window",
+      "move-next-window": "Move Tab to Next Window",
+      "new": "New Tab",
+      "reopen-closed": "Reopen Closed Tab",
+      "split-view": "Split View",
+      "swap-panes": "Swap Panes"
+    },
+    "toolbar": {
+      "split-view": "Split view"
+    },
+    "window": {
+      "close": "Close window",
+      "minimize": "Minimize window",
+      "toggle-maximized": "Toggle maximized"
+    }
+  },
+  "archive": {
+    "action": {
+      "label": "Archive"
+    },
+    "batch": {
+      "cancelled": "Archive batch cancelled.",
+      "inspect-failed": "Could not inspect archive paths: {error}",
+      "replaces-source": "The output folder would replace a selected source archive.",
+      "start-failed": "Could not start archive extraction."
+    },
+    "compression": {
+      "balanced": "Balanced",
+      "fast": "Fast",
+      "label": "Compression",
+      "maximum": "Maximum"
+    },
+    "conflict": {
+      "extract-hint": "Keep Both extracts to a separate, numbered folder. Existing files stay where they are.",
+      "extract-title": "Extraction Path Already Exists"
+    },
+    "count": {
+      "files": "{count} file",
+      "files-plural": "{count} files",
+      "folders": "{count} folder",
+      "folders-plural": "{count} folders",
+      "items": "{count} item",
+      "items-plural": "{count} items"
+    },
+    "destination": {
+      "extension-mismatch": "Use the filename extension for the selected format.",
+      "missing": "Enter a destination folder.",
+      "no-parent": "The source has no destination parent.",
+      "not-native": "Choose a native destination folder."
+    },
+    "dialog": {
+      "compress-confirm": "Compress",
+      "destination-label": "Destination Folder",
+      "extract-confirm": "Extract",
+      "extract-hint": "Extract into a new folder. Existing folders require a conflict decision.",
+      "extract-many-hint": "Extract {count} archives into separate folders inside this existing folder. Existing output folders require a conflict decision.",
+      "extract-many-title": "Extract Archives",
+      "extract-title": "Extract Archive",
+      "name-label": "Archive Name",
+      "output-folder-label": "New Output Folder"
+    },
+    "entry": {
+      "conflicting-types": "Archive entries have conflicting types.",
+      "duplicate-names": "Archive contains duplicate file names.",
+      "empty-name": "Archive has an empty file name.",
+      "negative-size": "Archive contains a negative file size.",
+      "size-inconsistent": "Archive file size is inconsistent or exceeds the output limit.",
+      "sparse-invalid": "Archive contains invalid sparse file extents.",
+      "special-unsupported": "Archive contains an unsupported special file.",
+      "traverses-link": "Archive entry traverses a file or link."
+    },
+    "error": {
+      "backend-failed": "Archive backend failed.",
+      "cancelled": "Archive operation cancelled.",
+      "damaged": "The archive is damaged or incomplete.",
+      "expanded-size-limit": "Archive exceeds the expanded-size limit.",
+      "extract-start-failed": "Could not start extraction.",
+      "item-open-failed": "Could not open archive item",
+      "native-only": "Archives currently support native files and folders only.",
+      "no-writer": "No archive writer is available.",
+      "publish-start-failed": "Could not start the archive publication.",
+      "read-failed": "Could not read this archive.",
+      "source-inspect-failed": "Could not inspect archive source",
+      "start-failed": "Could not start the archive operation.",
+      "time-limit": "Archive operation exceeded its time limit.",
+      "too-many-entries": "Archive has too many entries.",
+      "utf8-locale-missing": "A UTF-8 archive locale is unavailable."
+    },
+    "extract": {
+      "close-failed": "Could not close extracted data",
+      "finish-failed": "Could not finish extracted data",
+      "folder-failed": "Could not create extracted folder",
+      "folder-permissions-failed": "Could not set folder permissions",
+      "link-failed": "Could not create extracted link",
+      "permissions-failed": "Could not set extracted permissions",
+      "publish-failed": "Could not publish extracted file",
+      "stage-7z-failed": "Could not stage extracted 7z data",
+      "staging-failed": "Could not prepare archive staging",
+      "write-failed": "Could not write extracted data"
+    },
+    "extraction-offer": {
+      "invalid": "Invalid archive extraction offer.",
+      "local-path-required": "This extraction offer requires a local UTF-8 folder path.",
+      "not-acknowledged": "The source did not acknowledge the extraction request.",
+      "not-folder": "The extraction destination is not a folder.",
+      "not-permitted": "Writing to the extraction destination is not permitted."
+    },
+    "hard-link": {
+      "chain-too-deep": "Archive hard-link chain is too deep.",
+      "size-limit": "Archive hard links exceed the expanded-size limit.",
+      "target-cyclic": "Archive has a missing or cyclic hard-link target.",
+      "target-invalid": "Archive has an invalid hard-link target.",
+      "target-not-regular": "Archive hard link does not target a regular file."
+    },
+    "icon": {
+      "folder": "Folder",
+      "link": "Link"
+    },
+    "input": {
+      "folder-replaced": "The archive folder moved or was replaced.",
+      "ordinary-file-required": "This provider requires one ordinary archive file.",
+      "part-changed": "An archive part changed. Reload the archive contents.",
+      "part-read-failed": "Could not read archive part",
+      "part-truncated": "An archive part was truncated during this operation.",
+      "seek-before-start": "Archive seek precedes its input.",
+      "seek-origin-invalid": "Invalid archive seek origin.",
+      "seek-past-end": "Archive seek exceeds its input range.",
+      "seekable-size-limit": "Archive exceeds the seekable input-size limit.",
+      "size-invalid": "Archive is empty, special, or exceeds the combined input-size limit.",
+      "work-limit": "Archive exceeded its input-work limit."
+    },
+    "link": {
+      "cyclic": "Archive has a cyclic link chain.",
+      "escapes-folder": "Archive link escapes the extraction folder.",
+      "escapes-via-link": "Archive link escapes through another link.",
+      "too-deep": "Archive link is too deep."
+    },
+    "password": {
+      "confirm-label": "Confirm Password",
+      "encryption-hint": "ZIP AES-256 protects file contents. File names remain visible.",
+      "mismatch": "Passwords do not match.",
+      "missing": "Enter a password.",
+      "optional-label": "Password (optional)",
+      "prompt": "Enter the password to unlock the selected files.",
+      "request-expired": "This password request is no longer active.",
+      "title": "Archive Password",
+      "unlock": "Unlock",
+      "unlock-failed": "Could not unlock the data. Check the password or archive integrity.",
+      "wrong": "That password did not unlock all selected files. Try another password."
+    },
+    "path": {
+      "missing": "Archive entry has no pathname.",
+      "nonportable": "Archive contains an absolute or nonportable pathname.",
+      "parent-traversal": "Archive contains a parent-path traversal.",
+      "too-deep": "Archive paths are too deep.",
+      "too-long": "Archive pathname is too long."
+    },
+    "progress": {
+      "processing": "Processing {count} entry · {size}",
+      "processing-plural": "Processing {count} entries · {size}",
+      "reading": "Reading archive…"
+    },
+    "provider": {
+      "data-oversize": "Archive data exceeds its expected size.",
+      "output-limit": "The archive provider output exceeds its limit.",
+      "output-prepare-failed": "Could not prepare private archive output",
+      "output-read-failed": "Could not read the archive provider output.",
+      "output-write-failed": "Could not write archive provider output",
+      "password-channel-failed": "Could not create the archive password channel",
+      "password-pass-failed": "Could not pass the archive password",
+      "source-pass-failed": "Could not pass the held archive source",
+      "start-failed": "Could not start the archive provider.",
+      "terminated": "The archive provider terminated before completing.",
+      "wait-failed": "Could not wait for the archive provider."
+    },
+    "rar": {
+      "end-checksum-invalid": "RAR end-header checksum is invalid.",
+      "header-invalid": "RAR archive has an invalid or truncated header.",
+      "member-checksum-invalid": "RAR member checksum is invalid.",
+      "member-metadata-limit": "RAR member headers exceed the metadata limit.",
+      "multipart-unsupported": "Multipart RAR archives are not supported yet.",
+      "too-many-trailers": "RAR has too many trailing headers.",
+      "trailer-metadata-limit": "RAR trailing headers exceed the metadata limit."
+    },
+    "reader": {
+      "changed-before-extract": "Archive changed before extraction.",
+      "changed-during-password": "The archive changed while waiting for its password. Start again.",
+      "changed-reload": "The archive changed. Reload its contents before extracting.",
+      "container-limit": "Compressed archive exceeds its decoded-container limit.",
+      "default-name": "Archive",
+      "encrypted-links-unsupported": "Encrypted 7z link metadata is not supported yet.",
+      "expanded-size-limit": "Archive exceeds its expanded-size limit.",
+      "init-failed": "Could not initialize the archive reader.",
+      "member-not-produced": "The 7-Zip command did not produce an expected member.",
+      "metadata-limit": "Archive contents exceed the metadata limit.",
+      "no-container": "Compressed archive has no decoded container.",
+      "not-compressed": "The file is not compressed.",
+      "open-one-member": "Select one regular archive member to open.",
+      "output-limit": "Archive data exceeds its output limit.",
+      "rar-trailer-truncated": "RAR archive has a truncated trailing header.",
+      "selection-gone": "An archive selection no longer exists.",
+      "storage-size-range": "Archive storage size exceeds the supported range."
+    },
+    "sevenzip": {
+      "catalog-limit": "The 7z catalog exceeds its metadata limit.",
+      "command-required": "Encrypted 7z and RAR archives need the 7-Zip command (7zz or 7z) installed.",
+      "encrypted-links-unsupported": "Encrypted 7z link metadata is not supported yet.",
+      "extract-limit": "The 7-Zip command could not extract this archive within its limits.",
+      "header-invalid": "The 7z header is damaged or incomplete.",
+      "header-unlock-failed": "Could not unlock the 7z header.",
+      "listing-invalid": "The 7-Zip command returned an invalid listing.",
+      "members-unlock-failed": "Could not unlock the selected 7z members.",
+      "metadata-limit": "Archive contents exceed the metadata limit.",
+      "output-prepare-failed": "Could not prepare 7z output",
+      "output-read-failed": "Could not read the 7-Zip output",
+      "path-not-absolute": "The 7-Zip command path must be absolute.",
+      "read-failed": "The 7-Zip command could not read this archive."
+    },
+    "split-zip": {
+      "enumerate-failed": "Could not enumerate split ZIP parts",
+      "first-missing": "Split ZIP part 001 is missing.",
+      "inspect-failed": "Could not inspect split ZIP parts",
+      "not-distinct": "Split ZIP parts must be distinct regular files.",
+      "open-first": "Open the first split ZIP part (.zip.001).",
+      "part-missing": "Split ZIP part {part} is missing.",
+      "second-missing": "Split ZIP part 002 is missing. Keep all parts in the same folder.",
+      "set-changed": "The split ZIP part set changed. Reload the archive contents.",
+      "wrong-start": "Split ZIP parts start at 001."
+    },
+    "staging": {
+      "create-failed": "Could not create private archive staging storage.",
+      "not-enough-space": "Not enough available space to extract the selected archive files.",
+      "remove-failed": "Could not remove private archive staging: {error}",
+      "space-check-failed": "Could not inspect available archive storage"
+    },
+    "status": {
+      "cancelled": "Archive operation cancelled.",
+      "complete": "Archive operation complete.",
+      "skipped": "Archive operation skipped."
+    },
+    "type": {
+      "label": "Archive"
+    },
+    "view": {
+      "close": "Close archive",
+      "compressed-file": "{format} compressed file",
+      "encrypted": "Encrypted",
+      "extract": "Extract…",
+      "extract-here": "Extract Here",
+      "extract-here-tooltip": "Extract into a folder beside the archive",
+      "extract-selected": "Extract Selected…",
+      "extract-selected-here": "Extract Selected Here",
+      "extract-tooltip": "Choose where to extract",
+      "parent-folder": "Parent archive folder",
+      "read-only": "Read only",
+      "reload": "Reload archive",
+      "single-file-hint": "Decompresses to this single file. Its size is known only after extraction.",
+      "sort-tooltip": "Sort by {column}; click again to reverse",
+      "title": "Archive",
+      "unpacked-size": "{size} unpacked"
+    },
+    "writer": {
+      "aes-unavailable": "AES-256 ZIP encryption is unavailable for this format.",
+      "enumerate-failed": "Could not enumerate archive source",
+      "folder-changed": "An archive source folder changed.",
+      "format-unavailable": "Archive write format is unavailable.",
+      "inspect-failed": "Could not inspect archive source",
+      "link-metadata-limit": "Archive link names exceed the metadata limit.",
+      "link-read-failed": "Could not read archive source link.",
+      "name-metadata-limit": "Archive source names exceed the metadata limit.",
+      "password-invalid": "Use a password of at most 1024 bytes without NUL characters.",
+      "paths-invalid": "Archive paths are duplicated or too deep.",
+      "replaces-input": "An archive cannot replace one of its inputs.",
+      "source-changed": "An archive source changed.",
+      "source-changed-reading": "An archive source changed while reading.",
+      "source-incomplete": "An archive source could not be read completely.",
+      "source-replaced": "An archive source was replaced.",
+      "source-size-invalid": "An archive source has an invalid size.",
+      "special-file": "Special files cannot be compressed.",
+      "staging-size-limit": "Compressed archive exceeds the staging-size limit.",
+      "sync-failed": "Could not synchronize the archive",
+      "write-failed": "Could not write compressed archive"
+    },
+    "xz": {
+      "alloc-failed": "Could not allocate memory for the XZ decoder.",
+      "container-limit": "Compressed archive exceeds its decoded-container limit.",
+      "corrupt": "XZ archive is corrupt or truncated.",
+      "memory-limit": "XZ archive exceeds the decoder memory limit.",
+      "unsupported": "XZ archive uses unsupported compression or integrity checks."
+    }
+  },
+  "clipboard": {
+    "drop": {
+      "invalid-extraction": "Invalid archive extraction offer.",
+      "invalid-list": "Invalid dropped file list: {error}",
+      "read-failed": "Could not read the dropped file list from the source application."
+    }
+  },
+  "common": {
+    "accessed": "Accessed",
+    "back": "Back",
+    "cancel": "Cancel",
+    "cancelled": "Cancelled",
+    "cancelled-message": "Cancelled.",
+    "close": "Close",
+    "copy-report": "Copy Report",
+    "create": "Create",
+    "created": "Created",
+    "creating": "Creating…",
+    "details": "Details",
+    "failed": "Failed",
+    "file-system": "File System",
+    "forward": "Forward",
+    "group": "Group",
+    "items": "Items",
+    "location": "Location",
+    "modified": "Modified",
+    "name": "Name",
+    "open": "Open",
+    "owner": "Owner",
+    "permissions": "Permissions",
+    "properties": "Properties",
+    "reading-metadata": "Reading item metadata…",
+    "redo": "Redo",
+    "rename": "Rename",
+    "renaming": "Renaming…",
+    "replace": "Replace",
+    "saving": "Saving…",
+    "settings": "Settings",
+    "size": "Size",
+    "skipped": "Skipped",
+    "type": "Type",
+    "undo": "Undo",
+    "unknown": "Unknown",
+    "unknown-error": "Unknown error."
+  },
+  "create": {
+    "dialog": {
+      "save": "Save"
+    },
+    "error": {
+      "busy": "Another creation is still finishing.",
+      "destination-changed": "The destination changed. Close this dialog and try again.",
+      "destination-gone": "The destination folder is no longer available.",
+      "destination-unavailable": "The destination is unavailable. Close this dialog and try again.",
+      "failed": "Could not create: {error}",
+      "no-paste-folder": "Open an available writable folder to paste an image.",
+      "no-writable-folder": "Open an available writable folder to create a file or folder.",
+      "not-linkable": "This item cannot be linked right now.",
+      "redo-failed": "Could not redo creation: {error}",
+      "source-no-parent": "The source has no containing folder.",
+      "source-unavailable": "The source is unavailable. Close this dialog and try again.",
+      "undo-failed": "Could not undo creation: {error}"
+    },
+    "history": {
+      "changed-early": "The created item changed before history was captured.",
+      "changed-reversing": "The item changed during creation reversal.",
+      "cleanup-failed": "The operation completed, but its private folder could not be removed: {path}",
+      "invalid-entry": "Invalid creation history entry.",
+      "item-changed": "The created item changed. Creation history is no longer valid.",
+      "item-replaced": "The created item was replaced. Creation history is no longer valid.",
+      "link-source-changed": "The retained link source changed.",
+      "link-too-long": "The retained link target exceeds the history limit.",
+      "mode-not-restored": "The folder was created, but its mode/history could not be restored: {error}",
+      "non-native": "Creation history requires a native folder.",
+      "parent-changed": "The containing folder changed. Creation history is no longer valid.",
+      "recovery-failed": "Recovery could not be completed; inspect {path}",
+      "reversal-cancelled": "Creation reversal cancelled.",
+      "type-changed": "The created item's type changed."
+    },
+    "link": {
+      "default-name": "Link to {name}",
+      "destination-label": "Destination Folder",
+      "destination-required": "Enter a destination folder.",
+      "hard": "Hard Link",
+      "not-link": "This item is not a link.",
+      "symbolic": "Symbolic Link",
+      "target-missing": "The link's target no longer exists.",
+      "title": "Create Link",
+      "type-label": "Link Type"
+    },
+    "menu": {
+      "document": "New Document",
+      "file": "New File",
+      "folder": "New Folder"
+    },
+    "paste": {
+      "default-name": "Pasted image",
+      "title": "Paste Image"
+    },
+    "service": {
+      "cleanup-failed": "The item was created, but its private folder could not be removed: {path}",
+      "destination-changed": "The destination folder changed. Close this dialog and try again.",
+      "hard-link-files": "Hard links are available only for regular files, without following symbolic links.",
+      "hard-link-filesystem": "Hard links require a destination on the same filesystem.",
+      "non-native": "Choose a native destination folder.",
+      "selection-changed": "The selected item changed. Choose it again.",
+      "source-replaced": "The source was moved or replaced. Close this dialog and choose it again.",
+      "template-changed": "The template changed.",
+      "template-changed-reopen": "The template changed. Close this dialog and choose it again.",
+      "unsupported-folder": "Choose a local or administrator folder."
+    },
+    "stage": {
+      "cancelled": "Creation cancelled.",
+      "exchange-changed": "The item to exchange changed.",
+      "folder-changed": "The private creation folder changed.",
+      "item-changed": "The staged item changed.",
+      "source-changed": "The creation source changed while copying."
+    },
+    "template": {
+      "disabled": "The Templates folder is disabled.",
+      "from": "From {template}",
+      "limit-reached": "Template list limit reached",
+      "loading": "Loading templates…",
+      "none": "No document templates",
+      "not-configured": "No Templates folder is configured.",
+      "not-regular": "The template is not a regular file.",
+      "read-failed": "Some templates could not be read.",
+      "read-failed-detail": "Some templates could not be read: {error}",
+      "unavailable": "The Templates folder is unavailable."
+    },
+    "toast": {
+      "link-created": "Link created in {location}",
+      "redone": "Creation redone.",
+      "reversal-attention": "Creation reversal needs attention.",
+      "undone": "Creation undone."
+    }
+  },
+  "disk-usage": {
+    "action": {
+      "open-folder": "Open Folder",
+      "parent-folder": "Parent Folder",
+      "rescan": "Rescan",
+      "trash": "Move to Trash",
+      "trash-item": "Move {name} to Trash"
+    },
+    "chart": {
+      "other": "{count} other item",
+      "other-plural": "{count} other items",
+      "sunburst": "Sunburst",
+      "treemap": "Treemap",
+      "unreadable": "unreadable"
+    },
+    "error": {
+      "network-unsupported": "Network filesystems are not supported.",
+      "not-local": "Only local folders can be analyzed.",
+      "scan-failed": "Unable to analyze folder."
+    },
+    "progress": {
+      "detail": "{size} · {files} files · {folders} folders",
+      "title": "Scanning folder…"
+    },
+    "status": {
+      "cancelled": "Scan cancelled.",
+      "limit-reached": "Item limit reached",
+      "skipped-mounts": "{count} mount skipped",
+      "skipped-mounts-plural": "{count} mounts skipped",
+      "source-changed": "Items changed during the scan",
+      "unavailable": "{count} item unavailable",
+      "unavailable-plural": "{count} items unavailable"
+    },
+    "summary": {
+      "files": "{count} file",
+      "files-plural": "{count} files",
+      "folders": "{count} folder",
+      "folders-plural": "{count} folders",
+      "free-space": "{free} free of {total}",
+      "selected": "Selected: {name} ({size})"
+    },
+    "view": {
+      "close": "Close Disk Usage",
+      "empty": "This folder is empty.",
+      "size-hint": "Sizes show allocated disk space on this filesystem, counting hardlinks once.",
+      "title": "Disk Usage",
+      "title-folder": "Disk Usage · {folder}"
+    }
+  },
+  "errors": {
+    "file": {
+      "exists": "An item with that name already exists.",
+      "failed": "The operation failed.",
+      "into-itself": "A folder cannot be placed inside itself.",
+      "invalid-request": "The request is not valid.",
+      "is-folder": "The item is a folder.",
+      "location-unavailable": "The location is unavailable.",
+      "name-too-long": "The name is too long.",
+      "no-space": "There is not enough space.",
+      "not-empty": "The folder is not empty.",
+      "not-folder": "Not a folder.",
+      "not-found": "The item is no longer available.",
+      "not-mounted": "The location is not mounted.",
+      "not-supported": "This operation is not supported here.",
+      "parent-not-found": "The item or its folder is no longer available.",
+      "path-too-long": "The name is too long for this folder.",
+      "permission-denied": "Permission denied.",
+      "read-only": "The location is read-only.",
+      "source-changed": "The item changed. Try again.",
+      "would-merge": "The folders would have to be merged."
+    },
+    "name": {
+      "dot-reserved": "Names cannot be . or ..",
+      "empty": "Enter a name.",
+      "invalid-chars": "Names cannot contain / or a NUL byte.",
+      "invalid-utf8": "Enter a valid UTF-8 name."
+    }
+  },
+  "file-chooser": {
+    "button": {
+      "save": "Save",
+      "select": "Select"
+    },
+    "overwrite": {
+      "multiple": "{count} file already exists.",
+      "multiple-plural": "{count} files already exist.",
+      "single": "“{name}” already exists."
+    },
+    "title": {
+      "open-file": "Open File",
+      "open-files": "Open Files",
+      "open-folder": "Open Folder",
+      "save-file": "Save File",
+      "save-files": "Save Files"
+    },
+    "validation": {
+      "files-only": "Only files can be chosen.",
+      "folder-required": "Choose a folder.",
+      "folders-only": "Only folders can be chosen.",
+      "local-files-only": "Only local files can be chosen.",
+      "local-folders-only": "Only local folders can be chosen.",
+      "name-required": "Enter a file name.",
+      "name-slash": "A file name cannot contain “/”.",
+      "name-taken": "Choose another name.",
+      "recent-not-file": "This recent item no longer names a file.",
+      "single-file": "Choose one file."
+    }
+  },
+  "jobs": {
+    "count": {
+      "cancelled": "{count} cancelled",
+      "cancelled-plural": "{count} cancelled",
+      "completed": "{count} completed",
+      "completed-in": "{count} completed in {duration}",
+      "completed-in-plural": "{count} completed in {duration}",
+      "completed-plural": "{count} completed",
+      "failed": "{count} failed",
+      "failed-plural": "{count} failed",
+      "files-estimate": "{count}+ files",
+      "files-estimate-plural": "{count}+ files",
+      "items": "{count} items",
+      "items-plural": "{count} items",
+      "skipped": "{count} skipped",
+      "skipped-plural": "{count} skipped"
+    },
+    "detail": {
+      "current": "Current",
+      "elapsed": "Elapsed",
+      "files": "Files",
+      "item": "Item",
+      "items-truncated": "Item list truncated.",
+      "measuring": "Measuring",
+      "remaining": "Remaining",
+      "report-truncated": "Report truncated.",
+      "source-items": "Source items",
+      "speed": "Speed"
+    },
+    "details": {
+      "title": "Operation Details"
+    },
+    "duration": {
+      "days-hours": "{days}d {hours}h",
+      "hours-minutes": "{hours}h {minutes}m",
+      "minutes-seconds": "{minutes}m {seconds}s",
+      "seconds": "{seconds}s",
+      "under-second": "<1s"
+    },
+    "history": {
+      "aliases-changed": "The file or its hard-link aliases changed. History is no longer valid.",
+      "attribute-too-large": "A folder attribute exceeds the supported history metadata size.",
+      "attributes-changed": "Folder attributes changed.",
+      "attributes-too-large": "Folder attributes exceed the supported history metadata size.",
+      "copies-unverified": "The replayed copies could not be verified for Undo.",
+      "copy-incomplete": "Copy replay did not complete.",
+      "destination-occupied": "The history destination name is occupied: {path}",
+      "folder-changed-updating": "A history folder changed while its contents were updated.",
+      "folder-disappeared": "A recorded folder disappeared during an operation.",
+      "hard-link-owner": "Hard-link ownership changed during transfer.",
+      "inode-budget": "Native history exceeds its inode revision budget.",
+      "invalid-attributes": "Invalid folder attributes.",
+      "invalid-merge": "Invalid merged-folder history.",
+      "move-conflicts": "Move history folders could not be restored without conflicts.",
+      "move-incomplete": "Move replay did not complete.",
+      "namespace-unavailable": "The symbolic link namespace is unavailable.",
+      "no-inverse": "The moved items could not supply inverse history.",
+      "ownership-lost": "The restored folder permissions or ownership could not be preserved.",
+      "parent-changed": "An operation history containing folder changed.",
+      "parent-replaced": "An operation history containing folder was replaced.",
+      "provider-folder-changed": "A provider history folder changed.",
+      "provider-metadata-lost": "Provider history metadata became unavailable.",
+      "published-changed": "A published folder changed during its rename.",
+      "return-occupied": "A Move history return name is occupied: {path}",
+      "source-proof-lost": "A restored source folder lost its history proof.",
+      "source-replaced": "A restored source folder was replaced.",
+      "sources-unconfirmed": "Some moved sources were not confirmed removed.",
+      "special-files": "Operation history does not support special files.",
+      "stale": "This operation history record is stale.",
+      "symlink-changed": "The replayed symbolic link changed.",
+      "symlink-staging": "Could not remove symbolic link staging.",
+      "too-deep": "History paths exceed the supported nesting depth.",
+      "tree-limit": "Operation history exceeds its tree limit.",
+      "unknown-folder": "A recorded operation traverses an unknown folder."
+    },
+    "hub": {
+      "cleanup-transfer": "Clean up cancelled transfer",
+      "discard-undo": "Discard undo data",
+      "removal-changed": "File operations changed while preparing removal. Try again.",
+      "retained-item": "Retained item needs inspection",
+      "temporary-folder": "Temporary folder needs inspection"
+    },
+    "kind": {
+      "archive": "Archive operation",
+      "archive-drag": "Prepare archive drag",
+      "batch-rename": "Batch rename",
+      "copy": "Copy files",
+      "create-document": "Create document",
+      "create-file": "Create file",
+      "create-folder": "Create folder",
+      "create-link": "Create link",
+      "create-links": "Create links",
+      "delete-from-trash": "Delete from Trash",
+      "delete-permanently": "Delete permanently",
+      "empty-trash": "Empty Trash",
+      "extract": "Extract archives",
+      "move": "Move files",
+      "move-out-trash": "Move out of Trash",
+      "move-to-trash": "Move to Trash",
+      "permissions": "Change permissions",
+      "rename": "Rename item",
+      "restore": "Restore from Trash",
+      "save-image": "Save image"
+    },
+    "outcome": {
+      "completed": "Completed",
+      "copied": "Copied",
+      "deleted": "Deleted",
+      "deletion-unconfirmed": "Deletion unconfirmed",
+      "extracted": "Extracted",
+      "incomplete": "Incomplete changes",
+      "linked": "Linked",
+      "move-unconfirmed": "Move unconfirmed",
+      "moved": "Moved",
+      "not-deleted": "Not deleted",
+      "not-moved": "Not moved",
+      "not-restored": "Not restored",
+      "not-trashed": "Not trashed",
+      "partial": "Partial",
+      "permissions-updated": "Permissions updated",
+      "restore-unconfirmed": "Restoration unconfirmed",
+      "restored": "Restored",
+      "transferred": "Transferred",
+      "trashed": "Trashed"
+    },
+    "panel": {
+      "clear": "Clear",
+      "clear-tooltip": "Remove finished operations from the list",
+      "current-item": "Now: {item}",
+      "empty": "No file operations",
+      "pause": "Pause",
+      "resume": "Resume",
+      "retry-failed": "Retry Failed",
+      "review": "Review",
+      "title": "File operations",
+      "title-active": "File operations · {count} active",
+      "window-title": "File Operations"
+    },
+    "phase": {
+      "awaiting-confirmation": "Waiting for confirmation",
+      "awaiting-conflict": "Waiting for a conflict decision",
+      "awaiting-password": "Waiting for a password",
+      "checking-rename": "Checking rename preview…",
+      "cleaning-up": "Cleaning up…",
+      "collecting-targets": "Collecting targets…",
+      "compressing": "Compressing…",
+      "extracting": "Extracting…",
+      "measuring-size": "Measuring size…",
+      "paused": "Paused",
+      "preparing": "Preparing…",
+      "publishing-output": "Publishing output…",
+      "reading-archive": "Reading archive…",
+      "undoing-creation": "Undoing creation…",
+      "writing-device": "Writing to device…"
+    },
+    "progress": {
+      "archives": "{done} of {count} archives · {summary}",
+      "archives-named": "{done} of {count} archives · {name} · {summary}",
+      "archives-named-plural": "{done} of {count} archives · {name} · {summary}",
+      "archives-plural": "{done} of {count} archives · {summary}",
+      "done-at-least": "{done} of at least {total}",
+      "done-total": "{done} of {total}",
+      "entries-processed": "{count} entries · {size} processed",
+      "entries-processed-plural": "{count} entries · {size} processed",
+      "files": "{done} of {count}{plus} files",
+      "files-plural": "{done} of {count}{plus} files",
+      "files-short": "{done}/{count}{plus} files",
+      "files-short-plural": "{done}/{count}{plus} files",
+      "items": "{done} of {count} items",
+      "items-plural": "{done} of {count} items",
+      "size-at-least": "at least {size} so far",
+      "size-found": "{size}+ found",
+      "size-transferred": "{size} transferred",
+      "time-left": "{time} left",
+      "transferred-so-far": "{size} transferred so far",
+      "transferred-sources": "{size} transferred · {done} of {count} source items",
+      "transferred-sources-plural": "{size} transferred · {done} of {count} source items"
+    },
+    "redo": {
+      "batch-rename": "Redo batch rename",
+      "batch-rename-action": "Redo Batch Rename",
+      "copy": "Redo Copy",
+      "create-document": "Redo Create Document",
+      "create-file": "Redo Create File",
+      "create-folder": "Redo Create Folder",
+      "create-link": "Redo Create Link",
+      "create-links": "Redo Create Links",
+      "move": "Redo Move",
+      "move-to-trash": "Redo Move to Trash",
+      "rename": "Redo rename",
+      "rename-action": "Redo Rename",
+      "save-image": "Redo Save Image",
+      "title": "Redo: {title}"
+    },
+    "undo": {
+      "batch-rename": "Undo batch rename",
+      "batch-rename-action": "Undo Batch Rename",
+      "copy": "Undo Copy",
+      "create-document": "Undo Create Document",
+      "create-file": "Undo Create File",
+      "create-folder": "Undo Create Folder",
+      "create-link": "Undo Create Link",
+      "create-links": "Undo Create Links",
+      "move": "Undo Move",
+      "move-to-trash": "Undo Move to Trash",
+      "rename": "Undo rename",
+      "rename-action": "Undo Rename",
+      "save-image": "Undo Save Image",
+      "title": "Undo: {title}"
+    }
+  },
+  "launch": {
+    "chooser": {
+      "default-entry": "{name} (Default)",
+      "default-saved-changed": "Default saved, but the item changed. Select it again.",
+      "item-changed": "The item changed. Select it again.",
+      "loading": "Loading applications…",
+      "no-match": "No matching applications.",
+      "search-placeholder": "Search applications…",
+      "set-default": "Use as Default for This File Type",
+      "show-other": "Show Other Applications",
+      "show-suggested": "Show Suggested Applications",
+      "title": "Open With",
+      "title-plural": "Open {count} Items With",
+      "too-many": "More applications match. Refine your search."
+    },
+    "confirm": {
+      "hint": "Run this command only if you trust this launcher. Permission applies to this launch only.",
+      "launch-once": "Launch Once",
+      "title": "Run application launcher?"
+    },
+    "desktop-entry": {
+      "changed-reading": "The launcher changed while being read.",
+      "command-too-long": "The launcher command exceeds 8 KiB.",
+      "data-dir-relative": "The XDG data directory must be absolute.",
+      "invalid-utf8": "The launcher must contain valid UTF-8 text.",
+      "launch-failed": "Could not launch the application.",
+      "no-exec": "Only application launchers with an Exec command can be run.",
+      "size-invalid": "The launcher is empty or exceeds 256 KiB.",
+      "terminal-ignored": "Application launchers choose their own terminal behavior.",
+      "unavailable": "The application launcher or its executable is unavailable."
+    },
+    "file": {
+      "default-change-failed": "Could not change the default application.",
+      "default-not-editable": "This file type has no editable default.",
+      "no-application": "No application is associated with this file.",
+      "open-failed": "Could not open this file."
+    },
+    "program": {
+      "cancelled": "Launch cancelled.",
+      "changed": "The program changed. Select it again before running it.",
+      "cwd-not-native": "Running programs requires a native working folder.",
+      "invalid-request": "Invalid program or too many selected files.",
+      "not-executable": "Allow executing this file in Properties before running it.",
+      "not-native": "Running programs requires a native file outside Trash.",
+      "not-regular": "Only regular programs and scripts can be run.",
+      "not-runnable": "This file is not an ELF program or a script with an interpreter line.",
+      "start-failed": "Could not start the program.",
+      "started": "Program started.",
+      "target-changed": "The program target changed. Select it again before running it."
+    },
+    "scripts": {
+      "argument-limit": "The selected paths exceed the script argument limit.",
+      "empty": "No scripts installed",
+      "folder-changed": "The Scripts folder changed. Reopen the menu.",
+      "folder-not-native": "The Scripts folder must be native.",
+      "folder-unsafe": "The Scripts folder must be owned by you or root and not writable by others.",
+      "limit-reached": "Script list limit reached",
+      "loading": "Loading scripts…",
+      "native-files-only": "Scripts currently accept native files outside Trash.",
+      "open-folder": "Open Scripts Folder"
+    },
+    "terminal": {
+      "command-too-long": "The terminal command must be one line of at most 4096 bytes.",
+      "exit-failed": "The terminal exited unsuccessfully.",
+      "folder-inaccessible": "The terminal location is not an accessible folder.",
+      "folder-not-native": "Open Terminal Here requires a native folder.",
+      "invalid-command": "Invalid terminal command: {error}",
+      "launch-failed": "Could not launch the terminal.",
+      "location-arg-invalid": "The launcher location field must be a separate argument.",
+      "named-not-found": "Terminal '{name}' was not found. Check Settings > General > Terminal.",
+      "no-exec": "The terminal application has no executable command.",
+      "none-found": "No terminal was found. Choose a terminal in Settings > General > Terminal.",
+      "prepare-failed": "The terminal application could not be prepared.",
+      "unavailable": "No terminal is available. Check Settings > General > Terminal."
+    }
+  },
+  "location": {
+    "admin": {
+      "badge": "Administrator",
+      "invalid-uri": "Administrator locations require admin:/// with no host, credentials, query or fragment.",
+      "tooltip": "Administrator access · Return to normal access"
+    },
+    "backend": {
+      "admin-unavailable": "Administrator access is unavailable. Install or enable the GVfs admin backend, Polkit and a desktop authentication agent, then restart Luciole.",
+      "scheme-unavailable": "Desktop support for {scheme}:// is unavailable. Install or enable its GIO/GVfs backend and session services, then restart Luciole."
+    },
+    "breadcrumb": {
+      "parents": "Parent folders"
+    },
+    "discovery": {
+      "dns-sd-unavailable": "DNS-SD discovery is unavailable: {error}",
+      "no-multicast": "No multicast-capable network interface is available."
+    },
+    "listing": {
+      "link-target-missing": "The symbolic link target is unavailable. It may be missing or contain a link loop.",
+      "reading-metadata": "Reading metadata…",
+      "trash-unavailable": "Trash browsing is unavailable. The desktop trash service is not accessible.",
+      "tree-limit": "Tree entry limit reached. Open this folder to see all items."
+    },
+    "monitor": {
+      "network-refresh": "Refresh to update this network folder.",
+      "network-unsupported": "Network changes cannot be monitored; refresh to update.",
+      "recent-unsupported": "Recent changes cannot be monitored; refresh to update.",
+      "remote-unsupported": "Remote change monitoring is not implemented yet.",
+      "trash-refresh": "Refresh to update the Trash view."
+    },
+    "mount": {
+      "cancelled": "Mount cancelled.",
+      "failed": "Could not mount the location.",
+      "no-folder": "The drive mounted without an available folder.",
+      "no-local-path": "A configured mount needs a local path.",
+      "timeout": "Stopped waiting for the mount. It may still complete."
+    },
+    "open": {
+      "empty-path": "Enter a path or URI.",
+      "files-unsupported": "Opening files is not available yet.",
+      "network-no-target": "This network location has no valid destination. Refresh and try again.",
+      "recent-not-file": "This recent item no longer names a file.",
+      "trashed-item": "Restore this item before opening it."
+    },
+    "search": {
+      "filter-hint": "Filter names in the current folder only",
+      "filter-placeholder": "Filter files…",
+      "filter-tooltip": "Filtering the current folder: click to search subfolders",
+      "recursive-hint": "Search names in this folder and all subfolders",
+      "recursive-placeholder": "Search files…",
+      "recursive-tooltip": "Searching subfolders: click to filter the current folder only"
+    },
+    "selection": {
+      "listing-unavailable": "The listing is not available for selection.",
+      "single-only": "Only one item can be chosen."
+    },
+    "suggestions": {
+      "more-hint": "Arrow keys for more matches",
+      "more-matches": "More matches; type to narrow",
+      "unavailable": "Folder suggestions unavailable"
+    },
+    "title": {
+      "home": "Home",
+      "location": "Location",
+      "network": "Network",
+      "recent": "Recent",
+      "trash": "Trash"
+    }
+  },
+  "mounts": {
+    "auth": {
+      "failed": "Authentication failed.",
+      "request-failed": "Could not request administrator authentication.",
+      "unsupported-method": "The provider requested an unsupported authentication method."
+    },
+    "dialog": {
+      "connect": "Connect",
+      "drive-confirm-title": "Drive Confirmation",
+      "request-expired": "This request is no longer active.",
+      "server-confirm-title": "Server Confirmation",
+      "server-title": "Connect to Server",
+      "unlock": "Unlock",
+      "unlock-title": "Unlock Drive"
+    },
+    "drive": {
+      "in-use": "The drive is in use.",
+      "mount": "Mount",
+      "not-removable": "This drive can no longer be removed.",
+      "process": "process {pid}",
+      "unavailable": "This drive is no longer available.",
+      "volume-fallback": "Volume"
+    },
+    "field": {
+      "domain": "Domain",
+      "guest": "Guest",
+      "password": "Password",
+      "username": "Username",
+      "username-required": "Enter a username or connect as a guest."
+    },
+    "removal": {
+      "releasing": "Luciole is still releasing files on this drive. Try again."
+    },
+    "system": {
+      "automount-unavailable": "The system automount at {path} is unavailable.",
+      "share-not-mounted": "The expected share is not mounted at {path}."
+    }
+  },
+  "permissions": {
+    "account": {
+      "group-not-found": "Group was not found.",
+      "id-invalid": "Account ID is out of range.",
+      "lookup-failed": "Account lookup failed: {error}",
+      "lookup-size-limit": "Account lookup exceeded its size limit.",
+      "missing": "Enter an account name or a numeric ID.",
+      "not-found": "{role} account was not found.",
+      "user-role": "User"
+    },
+    "acl": {
+      "access-empty": "The access ACL cannot be empty.",
+      "access-list": "Access ACL",
+      "account-id-invalid": "Invalid ACL account ID.",
+      "account-not-allowed": "Only named user/group entries accept an account.",
+      "default-list": "Default ACL",
+      "default-policy-invalid": "Invalid default ACL policy.",
+      "default-policy-required": "Choose Edit existing or Create before changing default rules.",
+      "duplicate-change": "Each account or ACL role can be changed only once per list.",
+      "editor-entry-limit": "The ACL editor supports at most 128 entries per list.",
+      "entry-limit": "The ACL exceeds the editor's 128-entry limit.",
+      "entry-type-unsupported": "Unsupported ACL entry type.",
+      "inspect-unavailable": "ACL inspection is unavailable.",
+      "mask-conflict": "Choose either mask bit changes or an automatic mask policy.",
+      "mask-required": "Cannot remove the mask while named rules remain.",
+      "owning-group-missing": "The owning-group rule is missing.",
+      "patch-invalid": "Invalid ACL patch or too many rules (maximum 128 per list).",
+      "rule-change-invalid": "Invalid ACL rule change.",
+      "structure-invalid": "Invalid ACL: require owner, owning group and others; named accounts need a mask and unique IDs.",
+      "tag-invalid": "Invalid ACL tag or permissions.",
+      "unavailable": "ACL unavailable: {error}",
+      "unsupported-target": "ACL editing supports native regular files and folders, without following links."
+    },
+    "acl-editor": {
+      "add-defaults": "Add Defaults",
+      "add-defaults-tooltip": "Start from this folder's rules",
+      "add-group": "Add Group",
+      "add-user": "Add User",
+      "defaults-hint": "New files and folders created inside inherit these rules. Existing items keep theirs.",
+      "defaults-title": "Defaults for New Items",
+      "effective": "Effective {rights}",
+      "execute": "Execute",
+      "group": "Group",
+      "group-placeholder": "Group name or ID",
+      "mask": "Mask",
+      "others": "Others",
+      "owner": "Owner",
+      "owning-group": "Owning Group",
+      "read": "Read",
+      "recalculate-mask": "Recalculate Mask",
+      "recalculate-tooltip": "Set the mask to the union of the owning group and named rules",
+      "remove-defaults": "Remove Defaults",
+      "remove-rule": "Remove rule",
+      "rules-hint": "Rules grant rights to more users and groups. The mask caps the owning group and every named rule; rights above it show their effective value.",
+      "rules-title": "Rules",
+      "saving": "Saving access control…",
+      "unsaved": "Unsaved access control changes.",
+      "unsupported-target": "ACL inspection is available for one native regular file or folder.",
+      "user": "User",
+      "user-placeholder": "User name or ID",
+      "write": "Write"
+    },
+    "acl-tag": {
+      "effective": "effective",
+      "group": "group",
+      "mask": "mask",
+      "none": "none",
+      "other": "other",
+      "owner": "owner",
+      "owning-group": "owning group",
+      "user": "user"
+    },
+    "bulk-acl": {
+      "account-placeholder": "Name or numeric ID",
+      "add-group": "Add Group Rule",
+      "add-user": "Add User Rule",
+      "allow": "Allow",
+      "defaults-hint": "Edit existing preserves absent defaults. Create starts from each folder's updated rules when defaults are absent. Files and existing children are unaffected.",
+      "defaults-title": "Defaults for New Items in Folders",
+      "deny": "Deny",
+      "discard-tooltip": "Discard this rule change",
+      "edit-existing": "Edit Existing",
+      "execute": "Execute",
+      "group": "Group",
+      "keep": "Keep",
+      "mask": "Mask",
+      "mask-hint": "Keep preserves masks; a newly required mask starts with owning-group rights. Recalculate may widen effective access. Remove unused requires no named rules and restores owning-group rights.",
+      "mask-rights": "Mask Rights",
+      "others": "Others",
+      "owner": "Owner",
+      "owning-group": "Owning Group",
+      "read": "Read",
+      "recalculate": "Recalculate",
+      "remove": "Remove",
+      "remove-rule": "Remove Rule",
+      "remove-unused": "Remove Unused",
+      "rules-hint": "Keep preserves each item's rules. Changes apply only to the selected items, without visiting folder contents.",
+      "rules-title": "Rules",
+      "set-bits": "Set Bits",
+      "summary": "{readable} readable ACLs · {editable} editable · {unknown} unavailable or unknown",
+      "unsaved": "Unsaved ACL changes. Unrelated rules will be preserved.",
+      "user": "User",
+      "write": "Write"
+    },
+    "editor": {
+      "access-title": "Access",
+      "account-placeholder": "Name or numeric ID",
+      "acl-mask-hint": "Group mode bits control the ACL mask. Use ACL to see effective rights.",
+      "allow": "Allow",
+      "allowed": "Allowed",
+      "denied": "Denied",
+      "deny": "Deny",
+      "execute": "Execute",
+      "gid": "GID {id}",
+      "group-execute": "Group Execute",
+      "group-placeholder": "Keep current group (name or ID to change)",
+      "group-read": "Group Read",
+      "group-write": "Group Write",
+      "hard-links-hint": "Changes affect all hard links to this file.",
+      "items": "{count} item",
+      "items-plural": "{count} items",
+      "items-unknown": "{count} item · {unknown} unknown",
+      "items-unknown-plural": "{count} items · {unknown} unknown",
+      "keep": "Keep",
+      "loading": "Reading permissions…",
+      "mixed": "Mixed",
+      "mixed-unknown": "Mixed or unknown",
+      "others": "Others",
+      "others-execute": "Others Execute",
+      "others-read": "Others Read",
+      "others-write": "Others Write",
+      "owner-admin-hint": "Changing the owner requires administrator permissions.",
+      "owner-execute": "Owner Execute",
+      "owner-placeholder": "Keep current owner (name or ID to change)",
+      "owner-read": "Owner Read",
+      "owner-write": "Owner Write",
+      "ownership-hint": "Ownership changes can clear set-user/group-ID bits.",
+      "ownership-title": "Ownership",
+      "read": "Read",
+      "recursive-hint": "Change every file and folder inside, per kind.",
+      "recursive-label": "Include Folder Contents",
+      "saving": "Saving changes…",
+      "setgid": "Set Group ID",
+      "setgid-hint": "Run as the group; new items inherit the folder's group.",
+      "setuid": "Set User ID",
+      "setuid-hint": "Executables run as the file's owner.",
+      "special-title": "Special Permissions",
+      "sticky": "Sticky Bit",
+      "sticky-hint": "Only owners can delete or rename items inside.",
+      "uid": "UID {id}",
+      "write": "Write"
+    },
+    "fd": {
+      "mount-boundary-unknown": "Cannot identify the filesystem mount boundary."
+    },
+    "job": {
+      "acl-cancelled-early": "Cancelled before applying ACL changes.",
+      "acl-cancelled-partial": "Cancelled after applying some ACL changes. Completed changes remain applied.",
+      "acl-not-retained": "The filesystem did not retain the requested ACL.",
+      "acl-partial": "Some ACL changes were applied.",
+      "acl-saved": "Access control saved.",
+      "acl-unavailable": "ACL editing is unavailable.",
+      "acl-unavailable-item": "ACL editing is unavailable for this captured item.",
+      "bits-invalid": "Permission bits are out of range.",
+      "cancelled-applied": "Cancelled. Completed changes remain applied.",
+      "cancelled-collecting": "Cancelled while collecting targets. No changes attempted; total unknown.",
+      "cancelled-partial": "Cancelled after applying some requested changes.",
+      "changed-elsewhere": "Permissions or ownership changed elsewhere. Reopen Properties.",
+      "default-acl-folders": "Default ACLs apply only to folders.",
+      "group-not-member": "You must be a member of the requested group.",
+      "link-not-editable": "Link permissions cannot be edited.",
+      "no-changes": "No changes.",
+      "not-attempted": "No changes attempted: {error}",
+      "not-permitted": "Permission changes are not permitted.",
+      "not-retained": "The filesystem did not retain all requested permissions or ownership.",
+      "ownership-not-permitted": "Ownership changes are not permitted.",
+      "partial": "Some changes were applied.",
+      "saved": "Changes saved."
+    },
+    "recursive": {
+      "allow": "Allow",
+      "deny": "Deny",
+      "files": "Files",
+      "folders": "Folders",
+      "group-execute": "Group Execute",
+      "group-placeholder": "Keep group (name or ID to change)",
+      "group-read": "Group Read",
+      "group-write": "Group Write",
+      "hint": "Keep preserves each item's value. Symbolic links and mounted subtrees are skipped. Collection is limited to 16384 items and 128 folder levels; resource-limit failures apply no changes.",
+      "keep": "Keep",
+      "others-execute": "Others Execute",
+      "others-read": "Others Read",
+      "others-write": "Others Write",
+      "owner-execute": "Owner Execute",
+      "owner-placeholder": "Keep owner (name or ID to change)",
+      "owner-read": "Owner Read",
+      "owner-write": "Owner Write",
+      "ownership-title": "Ownership",
+      "setgid": "Set Group ID",
+      "setuid": "Set User ID",
+      "sticky": "Sticky Bit"
+    },
+    "result": {
+      "cancelled": "Not attempted; cancelled.",
+      "changed": "Changed",
+      "changed-elsewhere": "Permissions changed through another name.",
+      "changed-via-link": "Changed through another selected hard link before cancellation.",
+      "collection-incomplete": "Not attempted; collection did not complete.",
+      "default-acl-absent": "Default ACL absent; preserved.",
+      "default-acl-folders": "Only folders support a default ACL.",
+      "mode-summary": "mode {mode} · owner {owner} · group {group}",
+      "not-attempted": "Not attempted: {error}",
+      "partial": "Partially changed",
+      "partial-via-link": "Partially changed through another selected hard link before cancellation.",
+      "ready": "Ready",
+      "unchanged": "Unchanged",
+      "updated-via-link": "Updated through another selected hard link."
+    },
+    "results": {
+      "changed": "Changed",
+      "partial": "Partially changed",
+      "ready": "Ready",
+      "title": "Permission results",
+      "truncated": "Report truncated. All results remain available in Properties.",
+      "unchanged": "Unchanged"
+    },
+    "service": {
+      "link-mode-hint": "Symbolic links do not support mode changes. Ownership applies to the links themselves.",
+      "not-editable": "{count} item cannot be edited; see Results for details.",
+      "not-editable-plural": "{count} items cannot be edited; see Results for details.",
+      "not-inspected": "Not inspected; cancelled.",
+      "repeated-locations": "The selection contains repeated locations."
+    },
+    "summary": {
+      "cancelled": "{count} cancelled",
+      "changed": "{count} changed",
+      "failed": "{count} failed",
+      "partial": "{count} partially changed",
+      "skipped": "{count} skipped",
+      "unchanged": "{count} unchanged"
+    },
+    "target": {
+      "acl-changed": "Access control changed. Reopen Properties.",
+      "acl-changed-elsewhere": "Access control changed elsewhere. Reopen Properties.",
+      "changed-elsewhere": "Permissions or ownership changed elsewhere. Reopen Properties.",
+      "item-changed": "The item changed. Reopen Properties.",
+      "item-replaced": "The item moved or was replaced. Reopen Properties.",
+      "link-not-editable": "Link permissions cannot be edited. Ownership applies to the link itself.",
+      "no-identity": "The captured item has no provider identity; editing is unavailable.",
+      "not-native": "Permission editing is available for native items outside Trash.",
+      "not-owner": "Only the owner or an administrator can change these permissions.",
+      "parent-changed": "A containing folder changed. Reopen Properties.",
+      "provider-no-identity": "This provider does not identify the captured item; editing is unavailable.",
+      "read-only": "This filesystem is read-only."
+    },
+    "walk": {
+      "automount-skipped": "Configured automount subtree skipped.",
+      "depth-limit": "The recursive job exceeds 128 folder levels. Select smaller folders.",
+      "fd-limit": "Not enough file descriptors to collect this job. Select smaller folders.",
+      "item-limit": "The recursive job exceeds 16384 items. Select smaller folders.",
+      "link-skipped": "Symbolic link skipped; its target was not followed.",
+      "mount-boundary-unknown": "Cannot identify the filesystem mount boundary.",
+      "mount-skipped": "Mounted subtree skipped.",
+      "not-inspected": "Contents not inspected: {error}",
+      "partly-inspected": "Contents only partly inspected: {error}",
+      "visited-skipped": "Folder already visited; subtree skipped."
+    }
+  },
+  "preview": {
+    "error": {
+      "source-changed": "The previewed item changed. Select it again."
+    },
+    "panel": {
+      "calculating": "Calculating…",
+      "close": "Close preview",
+      "collapse-text-preview": "Collapse text preview",
+      "contents": "Contents",
+      "empty": "Select an item to preview",
+      "expand-text-preview": "Expand text preview",
+      "file-size": "File Size",
+      "open-with": "Open With…",
+      "partial": "Partial result",
+      "title": "Preview"
+    },
+    "status": {
+      "empty": "Empty",
+      "file-changed": "File changed",
+      "low-resolution": "Low resolution",
+      "no-text": "No text preview",
+      "not-utf8": "Not UTF-8 text",
+      "read-error": "Read error",
+      "remote-file": "Remote file",
+      "truncated": "Truncated"
+    },
+    "tooltip": {
+      "metadata-unavailable": "Metadata unavailable",
+      "source-changed": "This item changed",
+      "status": "Status",
+      "target": "Target"
+    }
+  },
+  "properties": {
+    "column": {
+      "sort-name-tooltip": "Sort by name; click again to reverse",
+      "sort-tooltip": "Sort by {column}; click again to reverse"
+    },
+    "count": {
+      "folder-replaced": "The folder was replaced before it was counted.",
+      "network-folder": "Network folders are not counted.",
+      "not-local": "Only local folders are counted."
+    },
+    "desktop-entry": {
+      "application": "Application",
+      "description": "Description",
+      "link-name": "Link name"
+    },
+    "dialog": {
+      "acl-hint": "Grant rights to more users and groups.",
+      "advanced-permissions": "Advanced Permissions…",
+      "apply": "Apply",
+      "back-permissions": "Back to permissions",
+      "change-icon": "Change Icon…",
+      "details": "Details…"
+    },
+    "document": {
+      "author": "Author",
+      "encrypted": "Encrypted",
+      "page-size": "Page size",
+      "pages": "Pages",
+      "pdf-version": "PDF version"
+    },
+    "error": {
+      "clipboard-unavailable": "The clipboard is not available.",
+      "request-busy": "A Properties request is still finishing.",
+      "source-changed": "A selected item changed. Reopen Properties.",
+      "too-many-items": "Select at most 4096 items for permission editing."
+    },
+    "image": {
+      "bit-depth": "Bit depth",
+      "bit-depth-value": "{value}-bit",
+      "color": "Color",
+      "compression": "Compression",
+      "format": "Format",
+      "grayscale": "Grayscale",
+      "grayscale-alpha": "Grayscale + alpha",
+      "indexed": "Indexed",
+      "orientation": "Orientation",
+      "pixel-size": "Pixel size",
+      "rgb": "RGB",
+      "rgba": "RGBA"
+    },
+    "kind": {
+      "file": "File",
+      "folder": "Folder",
+      "link": "Link",
+      "mount": "Mount",
+      "shortcut": "Shortcut",
+      "special": "Special"
+    },
+    "link": {
+      "resolved-target": "Resolved Target",
+      "target": "Link Target",
+      "target-status": "Target Status"
+    },
+    "media": {
+      "album": "Album",
+      "artist": "Artist",
+      "audio-bitrate": "Audio bitrate",
+      "audio-codec": "Audio codec",
+      "audio-depth": "Audio depth",
+      "bit-depth-value": "{value}-bit",
+      "bitrate": "Bitrate",
+      "channels": "Channels",
+      "color-space": "Color space",
+      "container": "Container",
+      "date": "Date",
+      "duration": "Duration",
+      "fps-value": "{value} fps",
+      "frame-rate": "Frame rate",
+      "frame-size": "Frame size",
+      "frames": "Frames",
+      "kbit-value": "{value} kbit/s",
+      "mbit-value": "{value} Mbit/s",
+      "pixel-format": "Pixel format",
+      "rotation": "Rotation",
+      "sample-rate": "Sample rate",
+      "title": "Title",
+      "track": "Track",
+      "video-codec": "Video codec"
+    },
+    "orientation": {
+      "mirrored-h": "Mirrored horizontally",
+      "mirrored-v": "Mirrored vertically",
+      "rotated-180": "180°",
+      "rotated-ccw": "90° counterclockwise",
+      "rotated-cw": "90° clockwise",
+      "transposed": "Transposed",
+      "transverse": "Transverse"
+    },
+    "progress": {
+      "applying": "Applying changes",
+      "applying-count": "Applying changes · {count} of {total} collected items",
+      "calculating": "Calculating…",
+      "cancelling": "Cancelling…",
+      "collecting": "Collecting targets (total unknown)",
+      "collecting-count": "Collecting targets… {count} found · total unknown",
+      "items-done": "{count} item completed",
+      "items-done-plural": "{count} items completed",
+      "reading-selection": "Reading selection"
+    },
+    "selection": {
+      "file-link-size": "File/Link Size",
+      "files": "Files",
+      "folder-contents": "Folder Contents",
+      "folders": "Folders",
+      "inaccessible": "{count} missing, changed or inaccessible item",
+      "inaccessible-plural": "{count} missing, changed or inaccessible items",
+      "inspected": "Inspected",
+      "inspected-count": "{inspected} of {total} items",
+      "inspection-limit": "Inspection Limit",
+      "limit-note": "Only the first 4096 selected items were inspected",
+      "links": "Links",
+      "metadata-unavailable": "Metadata unavailable",
+      "mixed": "Mixed",
+      "not-counted": "Not counted",
+      "other": "Other",
+      "range": "{start} to {end}",
+      "reading": "Reading selected items…",
+      "size-at-least": "At least {size}",
+      "some-unknown": "{value} (some unknown)",
+      "status": "Status",
+      "too-large": "Too large to total",
+      "unavailable": "Unavailable",
+      "unknown-sizes": "Unknown Sizes"
+    },
+    "status": {
+      "deleted": "Deleted",
+      "original": "Original"
+    },
+    "summary": {
+      "files": "{count} file",
+      "files-plural": "{count} files",
+      "folders": "{count} folder",
+      "folders-plural": "{count} folders",
+      "items": "{count} item",
+      "items-plural": "{count} items"
+    },
+    "tab": {
+      "acl": "Access Control List",
+      "general": "General"
+    },
+    "totals": {
+      "calculate": "Calculate",
+      "calculate-tooltip": "Calculate folder contents",
+      "calculated": "Calculated",
+      "calculating": "Calculating…",
+      "files": "{count} file",
+      "files-plural": "{count} files",
+      "folders": "{count} folder",
+      "folders-plural": "{count} folders",
+      "hint": "Includes hidden items and subfolders. Links are not followed.",
+      "limit-reached": "Inspection limit reached; some contents were not counted.",
+      "links": "{count} link",
+      "links-plural": "{count} links",
+      "non-native": "{count} non-native or Trash items could not be calculated.",
+      "not-calculated": "Not calculated",
+      "other": "{count} other",
+      "other-plural": "{count} other",
+      "partial": "Partial result",
+      "size-bytes": "{size} ({bytes} bytes)",
+      "size-overflow": "Size overflow",
+      "size-unknown": "Size unknown",
+      "source-changed": "Items changed during inspection; totals may be outdated.",
+      "stop": "Stop",
+      "stop-tooltip": "Stop calculating folder contents",
+      "stopped-partial": "Stopped · partial result",
+      "stopping": "Stopping…",
+      "title": "Contents",
+      "unreadable": "{count} unreadable, missing or repeated folders/items."
+    },
+    "value": {
+      "mixed": "Mixed",
+      "reading": "Reading…",
+      "some-unknown": "{value} (some unknown)"
+    }
+  },
+  "rename": {
+    "batch": {
+      "busy": "Another rename is still finishing.",
+      "done": "{count} item renamed.",
+      "done-plural": "{count} items renamed.",
+      "failed": "Could not rename: {error}",
+      "job-title": "Batch rename in {path}",
+      "not-renamable": "This selection cannot be renamed right now.",
+      "redo-failed": "Could not redo batch rename: {error}",
+      "redone": "{count} rename redone.",
+      "redone-plural": "{count} renames redone.",
+      "undo-failed": "Could not undo batch rename: {error}",
+      "undone": "{count} rename undone.",
+      "undone-plural": "{count} renames undone."
+    },
+    "column": {
+      "current-name": "Current Name",
+      "new-name": "New Name"
+    },
+    "count": {
+      "cancelled": "{count} Cancelled",
+      "cancelled-plural": "{count} Cancelled",
+      "failed": "{count} Failed",
+      "failed-plural": "{count} Failed",
+      "needs-attention": "{count} Needs attention",
+      "needs-attention-plural": "{count} Needs attention",
+      "renamed": "{count} Renamed",
+      "renamed-plural": "{count} Renamed",
+      "unchanged": "{count} Unchanged",
+      "unchanged-plural": "{count} Unchanged",
+      "unconfirmed": "{count} Unconfirmed",
+      "unconfirmed-plural": "{count} Unconfirmed"
+    },
+    "dialog": {
+      "attention-summary": "{count} name needs attention",
+      "attention-summary-plural": "{count} names need attention",
+      "change-summary": "{changes} of {count} name will change",
+      "change-summary-plural": "{changes} of {count} names will change",
+      "checking": "Checking names…",
+      "confirm": "Rename {count} Item",
+      "confirm-plural": "Rename {count} Items",
+      "hint": "Enter a new UTF-8 name for this item.",
+      "preparing": "Preparing selection…",
+      "progress": "Renaming… · {completed} of {count} item",
+      "progress-plural": "Renaming… · {completed} of {count} items"
+    },
+    "error": {
+      "busy": "Another rename is still finishing.",
+      "failed": "Could not rename: {error}",
+      "item-changed": "The item changed.",
+      "item-replaced": "The item was replaced or moved. Reopen Rename.",
+      "item-unavailable": "The item is unavailable. Reopen Rename.",
+      "not-renamable": "This item cannot be renamed right now.",
+      "parent-changed": "The containing folder changed. Reopen Rename.",
+      "redo-failed": "Could not redo rename: {error}",
+      "remote-unsupported": "Renaming remote items is not supported yet.",
+      "root": "The filesystem root cannot be renamed.",
+      "undo-failed": "Could not undo rename: {error}"
+    },
+    "heading": {
+      "add-confirm": "Add",
+      "add-title": "Add Heading",
+      "changed": "This separator changed. Close this dialog and try again.",
+      "gone": "This separator is no longer available.",
+      "hint": "Shown under the separator line. Only Luciole shows it.",
+      "label": "Heading",
+      "rename-title": "Rename Heading"
+    },
+    "history": {
+      "batch-cancelled": "Batch rename reversal cancelled.",
+      "batch-item-changed": "A renamed item changed. Rename history is no longer valid.",
+      "batch-parent-changed": "The containing folder changed. Rename history is no longer valid.",
+      "changed-checking": "A renamed item changed while its history was checked.",
+      "changed-early": "The renamed item changed before history was captured.",
+      "invalid-entry": "Invalid rename history entry.",
+      "invalid-name": "Invalid rename history name.",
+      "item-changed": "The renamed item changed. Rename history is no longer valid.",
+      "item-replaced": "A renamed item was replaced. Rename history is no longer valid.",
+      "nothing-restorable": "No names can be restored.",
+      "parent-changed": "The containing folder changed. Rename history is no longer valid.",
+      "parent-changed-early": "The containing folder changed before history was captured.",
+      "restore-failed": "Original name could not be restored: {error}",
+      "reversal-cancelled": "Rename reversal cancelled."
+    },
+    "icon": {
+      "place-changed": "This place changed. Choose an icon again.",
+      "place-changed-retry": "This place changed. Try choosing an icon again.",
+      "save-failed": "Could not save the bookmark icon. Try again.",
+      "title": "Choose Bookmark Icon"
+    },
+    "mode": {
+      "find-replace": "Find/replace",
+      "numbering": "Numbering",
+      "pattern": "Pattern"
+    },
+    "option": {
+      "digits": "Digits",
+      "find": "Find",
+      "keep-extensions": "Keep Extensions",
+      "pattern-hint": "Use {name} for the original name and {number} for its sequence number. Double braces produce literal braces.",
+      "regex": "Regex",
+      "regex-hint": "Use an ECMAScript regular expression. In Replace, use $1, $2, … for captures.",
+      "start-at": "Start At"
+    },
+    "place": {
+      "changed": "This place changed. Close this dialog and try again.",
+      "gone": "This place is no longer available. Close this dialog and try again.",
+      "hint": "Changes the place label without renaming the folder.",
+      "label-required": "Enter a label.",
+      "save-failed": "Could not save the label. Close this dialog and try again.",
+      "saving": "Places are being saved. Try again shortly.",
+      "title": "Rename Place",
+      "unavailable": "This place is unavailable for editing. Reload Places and try again."
+    },
+    "preview": {
+      "duplicate-name": "Duplicate destination name.",
+      "find-required": "Enter text to find.",
+      "invalid-regex": "Invalid regular expression: {error}",
+      "name-taken": "An unselected item already has this name.",
+      "name-too-long": "Generated name is too long.",
+      "options-too-large": "Rename options exceed their limits.",
+      "pattern-hint": "Use {name}, {number}, {{ or }} in the pattern.",
+      "regex-failed": "Regular expression matching failed: {error}",
+      "regex-required": "Enter a regular expression to find.",
+      "too-long-folder": "Name is too long for this folder."
+    },
+    "result": {
+      "needs-attention": "Needs attention",
+      "renamed": "Renamed",
+      "retained-at": "Retained at {path}",
+      "unchanged": "Unchanged",
+      "unconfirmed": "Unconfirmed"
+    },
+    "service": {
+      "invalid-names": "The selection contains invalid or repeated names.",
+      "item-changed": "An item changed during the operation.",
+      "location-unconfirmed": "The item's final location could not be confirmed.",
+      "non-native": "Batch rename requires a native folder.",
+      "not-writable": "The containing folder is not writable.",
+      "parent-changed": "The containing folder changed. Close this dialog and select the items again.",
+      "path-unavailable": "The held folder's current path is unavailable.",
+      "select-native": "Select entries inside a native folder.",
+      "select-one-folder": "Select identified items from one native folder.",
+      "selection-changed": "A selected item changed or cannot be renamed. Select it again.",
+      "source-changed": "Source changed. Close and select it again.",
+      "unknown-mode": "Unknown rename mode."
+    },
+    "status": {
+      "needs-attention": "Needs attention",
+      "renamed": "Renamed",
+      "unchanged": "Unchanged",
+      "unconfirmed": "Unconfirmed"
+    },
+    "toast": {
+      "redone": "Rename redone.",
+      "undone": "Rename undone."
+    }
+  },
+  "settings": {
+    "browse-archives": {
+      "hint": "Otherwise Open uses the default application; Browse Archive stays in the context menu",
+      "label": "Browse Archives in Luciole"
+    },
+    "cache-clear": {
+      "busy": "Clearing…",
+      "busy-status": "Clearing cache…",
+      "button": "Clear Cache",
+      "hint": "Thumbnails are made again when needed",
+      "label": "Cached Thumbnails"
+    },
+    "cache-limit": {
+      "hint": "Bounds the shared cache; oldest thumbnails go first",
+      "label": "Disk Cache Limit"
+    },
+    "card": {
+      "cache": "Cache",
+      "column-view": "Column View",
+      "column-widths": "Column Widths",
+      "context-menus": "Context Menus",
+      "dates-times": "Dates and Times",
+      "deletion-drives": "Deletion and Drives",
+      "files": "Files",
+      "generation": "Generation",
+      "opening": "Opening",
+      "opening-typing": "Opening and Typing",
+      "preview": "Preview",
+      "sidebar": "Sidebar",
+      "sorting": "Sorting",
+      "tabs-windows": "Tabs and Windows",
+      "terminal": "Terminal",
+      "theme": "Theme",
+      "toolbar": "Toolbar",
+      "visible-columns": "Visible Columns",
+      "window": "Window"
+    },
+    "center-tabs": {
+      "hint": "Group tabs in the middle of the tab bar",
+      "label": "Center Tabs"
+    },
+    "click-to-edit": {
+      "hint": "With breadcrumbs shown, click the current folder or empty space once to edit",
+      "label": "Single-Click Location Bar to Edit"
+    },
+    "close-buttons": {
+      "hint": "On tabs, dialogs, panes and the preview; Escape still closes",
+      "label": "Show Close Buttons"
+    },
+    "color-scheme": {
+      "dark": "Dark",
+      "hint": "Automatic follows Noctalia's theme mode",
+      "label": "Color Scheme",
+      "light": "Light"
+    },
+    "column-order": {
+      "hint": "Drag a column header to move it",
+      "label": "Column Order"
+    },
+    "column-width": {
+      "hint": "Preferred width; resized columns keep their own",
+      "label": "Column Width"
+    },
+    "column-widths": {
+      "name": "Name (0 = auto)"
+    },
+    "compact-menus": {
+      "hint": "Shorter rows and smaller text",
+      "label": "Compact Context Menus"
+    },
+    "confirm-deletion": {
+      "hint": "Ask before permanent deletion; unavailable Trash and Empty Trash always ask",
+      "label": "Confirm Permanent Deletion"
+    },
+    "confirm-removal": {
+      "hint": "Ask before safely removing, ejecting or unmounting a drive",
+      "label": "Confirm Drive Removal"
+    },
+    "corner-radius": {
+      "hint": "Scales every rounded corner",
+      "label": "Corner Roundness"
+    },
+    "date-format": {
+      "friendly": "Friendly",
+      "hint": "How file dates appear in lists and grids",
+      "iso": "ISO",
+      "label": "Date Format",
+      "relative": "Relative"
+    },
+    "density": {
+      "comfortable": "Comfortable",
+      "compact": "Compact",
+      "hint": "Spacing of rows and items",
+      "label": "Density"
+    },
+    "dialog": {
+      "title": "Settings - {page}"
+    },
+    "disk-usage-limit": {
+      "hint": "Items Disk Usage scans; larger folders show a partial result",
+      "label": "Disk Usage Limit"
+    },
+    "drop-action": {
+      "ask": "Ask What to Do",
+      "copy": "Copy Here",
+      "hint": "Without a modifier key",
+      "label": "When Dropping Files",
+      "move": "Move Here"
+    },
+    "emblems": {
+      "hint": "Badges on links and read-only items",
+      "label": "Link and Read-Only Emblems"
+    },
+    "error": {
+      "save-failed": "Cannot save settings."
+    },
+    "expandable-folders": {
+      "hint": "Expand folders in place in List view",
+      "label": "Expandable Folders"
+    },
+    "folder-icon": {
+      "change-failed": "Could not change the folder icon. Try again.",
+      "image-unaddressable": "Could not address the image file.",
+      "not-supported": "Setting a folder icon is not supported here.",
+      "picker-title": "Choose Folder Icon",
+      "write-failed": "Could not write the folder's .directory file."
+    },
+    "folder-in-title": {
+      "hint": "Taskbars and window lists show the folder name",
+      "label": "Show Folder in Window Title"
+    },
+    "folder-size-limit": {
+      "hint": "Items counted per folder; larger folders show a partial size marked “≥”",
+      "label": "Folder Size Limit"
+    },
+    "folder-sizes": {
+      "hint": "In the Size column, preview and Properties; otherwise Properties offers Calculate",
+      "label": "Calculate Folder Sizes"
+    },
+    "folder-tree": {
+      "hint": "Browse folders as an expandable tree",
+      "label": "Show Folder Tree"
+    },
+    "folder-views": {
+      "hint": "View and sort changes apply to the current folder only",
+      "label": "Remember View and Sort per Folder"
+    },
+    "folders-first": {
+      "hint": "Folders, and links to them, before files",
+      "label": "Folders First"
+    },
+    "full-path": {
+      "hint": "Use an editable path in the location bar",
+      "label": "Always Show Full Path"
+    },
+    "glyph-picker": {
+      "all-categories": "All Categories",
+      "confirm": "Use Icon",
+      "no-selection": "Select an icon",
+      "reset": "Reset to Default",
+      "search-placeholder": "Search icons by name",
+      "title": "Choose Icon"
+    },
+    "grid-icon-size": {
+      "hint": "Size of icons in Grid view",
+      "label": "Icon Size"
+    },
+    "grouping": {
+      "hint": "Section headings in List and Grid. Sorting applies within each group; per-folder views can remember the choice."
+    },
+    "heading-field": {
+      "control-chars": "Headings cannot contain control characters.",
+      "empty": "Enter a heading.",
+      "invalid-utf8": "Headings must be valid UTF-8 text.",
+      "too-long": "Headings can contain at most 256 UTF-8 bytes."
+    },
+    "hidden-last": {
+      "hint": "Hidden items after visible ones",
+      "label": "Hidden Last"
+    },
+    "icon-picker": {
+      "all-icons": "All Icons",
+      "confirm": "Use Icon",
+      "folders-only": "Folders Only",
+      "no-selection": "Select an icon",
+      "reset": "Reset to Default",
+      "search-placeholder": "Search icons by name",
+      "title": "Choose Folder Icon",
+      "unthemed": "Unthemed"
+    },
+    "item-limit": {
+      "1-million": "1 Million Items",
+      "10-million": "10 Million Items",
+      "10-thousand": "10 Thousand Items",
+      "100-thousand": "100 Thousand Items",
+      "2-million": "2 Million Items",
+      "none": "No Limit"
+    },
+    "keybind": {
+      "clear-tooltip": "Clear shortcut",
+      "conflict": "{shortcut} is already used by {command}.",
+      "conflict-other-scope": "{shortcut} is also used by {command} in another scope.",
+      "invalid": "This shortcut cannot be used.",
+      "needs-modifier": "Printable keys need Ctrl, Alt or another modifier.",
+      "no-modifiers": "This shortcut does not accept modifiers.",
+      "recording-placeholder": "Press keys…",
+      "super-reserved": "Super shortcuts are reserved by the compositor.",
+      "unset-placeholder": "Add shortcut"
+    },
+    "keybind-scope": {
+      "controls": "Controls",
+      "file-browser": "File Browser"
+    },
+    "label-field": {
+      "control-chars": "Labels cannot contain control characters.",
+      "empty": "Enter a label.",
+      "invalid-utf8": "Labels must be valid UTF-8 text.",
+      "too-long": "Labels can contain at most 256 UTF-8 bytes."
+    },
+    "long-filenames": {
+      "end": "Shorten at the End",
+      "hint": "Grid view wraps names over two lines first",
+      "label": "Long Filenames",
+      "middle": "Shorten in the Middle"
+    },
+    "menu-icons": {
+      "hint": "Action icons at the start of each row",
+      "label": "Icons in Context Menus"
+    },
+    "modified-caption": {
+      "hint": "When each file changed, below its name",
+      "label": "Modified Date Caption"
+    },
+    "new-folder-button": {
+      "hint": "File pickers always show it",
+      "label": "New Folder Button"
+    },
+    "opacity": {
+      "hint": "Menus and dialogs stay opaque",
+      "label": "Background Opacity"
+    },
+    "open-items": {
+      "double-click": "Double Click",
+      "hint": "How a click opens files and folders",
+      "label": "Open Items",
+      "single-click": "Single Click"
+    },
+    "operations-button": {
+      "hint": "The main menu still opens File Operations",
+      "label": "File Operations Button",
+      "while-busy": "While Busy"
+    },
+    "option": {
+      "always": "Always",
+      "automatic": "Automatic",
+      "never": "Never"
+    },
+    "order": {
+      "custom": "Custom",
+      "default": "Default"
+    },
+    "parent-button": {
+      "hint": "The breadcrumbs still go up",
+      "label": "Parent Folder Button"
+    },
+    "picker-icon-size": {
+      "hint": "Kept apart from the browser's icon size",
+      "label": "Grid Icon Size"
+    },
+    "picker-sort": {
+      "hint": "Kept apart from the browser's sorting"
+    },
+    "preview-width": {
+      "hint": "Width of the side preview",
+      "label": "Preview Width"
+    },
+    "reduce-animations": {
+      "hint": "Skip fades, smooth scrolling and drawer slides",
+      "label": "Reduce Animations"
+    },
+    "remember-recent": {
+      "hint": "Add files opened or picked here to the shared recent list",
+      "label": "Remember Opened Files"
+    },
+    "reset": {
+      "confirm": "Confirm Reset",
+      "label": "Reset All Settings"
+    },
+    "restore-tabs": {
+      "hint": "Reopens them once, in the next new window",
+      "label": "Restore Tabs from Last Closed Window"
+    },
+    "search": {
+      "no-results": "No settings match your search.",
+      "placeholder": "Search settings",
+      "title": "Settings - Search"
+    },
+    "search-field": {
+      "hint": "Still appears when searching or filtering",
+      "label": "Search Field"
+    },
+    "section": {
+      "appearance": "Appearance",
+      "file-picker": "File Picker",
+      "general": "General",
+      "keybinds": "Keybinds",
+      "list-columns": "List Columns",
+      "thumbnails": "Thumbnails",
+      "views": "Views"
+    },
+    "selection-gutters": {
+      "hint": "Keep visible gaps between adjacent selected tiles",
+      "label": "Selection Gutters"
+    },
+    "show-backups": {
+      "hint": "Files whose names end in ~",
+      "label": "Show Backup Files (*~)"
+    },
+    "show-delete": {
+      "hint": "Also show this action where Move to Trash is available",
+      "label": "Show Delete Permanently in Context Menus"
+    },
+    "show-drives": {
+      "hint": "Drives, removable devices and network shares",
+      "label": "Show Drives"
+    },
+    "show-hidden": {
+      "hint": "Names starting with a dot",
+      "label": "Show Hidden Files",
+      "picker-hint": "Names starting with a dot, in file picker windows"
+    },
+    "show-network": {
+      "hint": "An entry for browsing network locations",
+      "label": "Show Network"
+    },
+    "show-parents": {
+      "hint": "Include parent folders when entering Column view",
+      "label": "Show Parent Folders"
+    },
+    "show-preview": {
+      "hint": "Side preview of the selection when space permits",
+      "label": "Show Preview",
+      "picker-hint": "Side preview in file picker windows"
+    },
+    "show-recent": {
+      "hint": "The files you used last, in any application",
+      "label": "Show Recent"
+    },
+    "show-sidebar": {
+      "hint": "Docked in wide windows; narrow windows use a drawer",
+      "label": "Show Sidebar"
+    },
+    "sidebar-button": {
+      "hint": "The main menu still toggles the sidebar",
+      "label": "Sidebar Button"
+    },
+    "sidebar-width": {
+      "hint": "Width of the docked sidebar",
+      "label": "Sidebar Width"
+    },
+    "single-window": {
+      "hint": "Launches and Show Items requests open tabs in the existing window; New Window becomes a new tab",
+      "label": "Single Window"
+    },
+    "size-caption": {
+      "hint": "Each file's size below its name",
+      "label": "File Size Caption"
+    },
+    "sort-button": {
+      "hint": "The main menu still sorts",
+      "label": "Sort Button"
+    },
+    "sort-by": {
+      "hint": "List headers also sort by their column",
+      "label": "Sort By"
+    },
+    "sort-descending": {
+      "hint": "Descending instead of ascending",
+      "label": "Reverse Order"
+    },
+    "start-folder": {
+      "hint": "When the application suggests no folder",
+      "home": "Home",
+      "label": "Start Folder",
+      "last-used": "Last Used Folder"
+    },
+    "status-bar": {
+      "hint": "Item count and free space, even when idle",
+      "label": "Always Show Status Bar"
+    },
+    "switch-new-tab": {
+      "hint": "Otherwise keep browsing the current tab",
+      "label": "Switch to New Folder Tabs"
+    },
+    "system-decorations": {
+      "hint": "Let the compositor draw the window frame",
+      "label": "Use System Title Bar and Borders"
+    },
+    "tab-bar": {
+      "hint": "Even with a single tab",
+      "label": "Always Show Tab Bar"
+    },
+    "terminal-command": {
+      "hint": "For example: foot or kitty. Leave empty to use $TERMINAL, then automatic discovery.",
+      "label": "Terminal Command"
+    },
+    "thumbnail-checkerboard": {
+      "hint": "Show a checkerboard behind transparent areas of thumbnails",
+      "label": "Transparency Checkerboard"
+    },
+    "thumbnail-size-limit": {
+      "hint": "Larger files get no thumbnail; video and audio are not limited",
+      "label": "Thumbnail Source Size Limit"
+    },
+    "thumbnails": {
+      "all-locations": "All Locations",
+      "hint": "All locations can generate thumbnails on mounted shares. Unmounted locations use cached thumbnails.",
+      "label": "Show Thumbnails",
+      "local-files": "Local Files"
+    },
+    "time-format": {
+      "12-hour": "12-Hour",
+      "24-hour": "24-Hour",
+      "hint": "12-hour or 24-hour clock for file timestamps",
+      "label": "Time Format"
+    },
+    "toolbar-order": {
+      "hint": "Right-click a toolbar button to move it",
+      "label": "Button Order"
+    },
+    "type-caption": {
+      "hint": "Each file's type below its name",
+      "label": "File Type Caption"
+    },
+    "typing-mode": {
+      "filter": "Filter Current Folder",
+      "hint": "What typing in a folder does",
+      "label": "When Typing",
+      "search": "Search Subfolders",
+      "select": "Select Names"
+    },
+    "view-mode": {
+      "columns": "Columns",
+      "grid": "Grid",
+      "hint": "Layout for browsing folders",
+      "label": "View",
+      "list": "List",
+      "picker-hint": "Kept apart from the browser's view"
+    },
+    "view-switch": {
+      "hint": "The main menu still switches views",
+      "label": "View Switch"
+    }
+  },
+  "shortcuts": {
+    "command": {
+      "administrator-access": "Administrator Access",
+      "clear-selection": "Clear Selection",
+      "close-pane": "Close Pane",
+      "close-tab": "Close Tab",
+      "close-window": "Close Window",
+      "column-view": "Column View",
+      "context-menu": "Context Menu",
+      "copy": "Copy",
+      "copy-path": "Copy Path",
+      "copy-uri": "Copy URI",
+      "create-file": "Create File",
+      "create-folder": "Create Folder",
+      "cut": "Cut",
+      "delete-permanently": "Delete Permanently",
+      "duplicate-tab": "Duplicate Tab",
+      "edit-location": "Edit Location",
+      "focus-next": "Focus Next",
+      "focus-previous": "Focus Previous",
+      "fullscreen": "Fullscreen",
+      "grid-view": "Grid View",
+      "home-folder": "Home Folder",
+      "invert-selection": "Invert Selection",
+      "keyboard-shortcuts": "Keyboard Shortcuts",
+      "list-view": "List View",
+      "move-down": "Move Down",
+      "move-first": "Move to First",
+      "move-last": "Move to Last",
+      "move-left": "Move Left",
+      "move-right": "Move Right",
+      "move-to-trash": "Move to Trash",
+      "move-up": "Move Up",
+      "new-tab": "New Tab",
+      "new-window": "New Window",
+      "next-tab": "Next Tab",
+      "open-background-tab": "Open in New Tab in Background",
+      "open-new-tab": "Open in New Tab",
+      "open-new-window": "Open in New Window",
+      "open-other-pane": "Open in Other Pane",
+      "open-terminal": "Open Terminal",
+      "page-down": "Move Down One Page",
+      "page-up": "Move Up One Page",
+      "parent-folder": "Parent Folder",
+      "paste": "Paste",
+      "previous-tab": "Previous Tab",
+      "quick-preview": "Quick Preview",
+      "quit": "Quit",
+      "refresh": "Refresh",
+      "reopen-closed-tab": "Reopen Closed Tab",
+      "reset-zoom": "Reset Zoom",
+      "search": "Search",
+      "select-all": "Select All",
+      "select-last-tab": "Select Last Tab",
+      "select-pattern": "Select Pattern",
+      "select-tab-1": "Select Tab 1",
+      "select-tab-2": "Select Tab 2",
+      "select-tab-3": "Select Tab 3",
+      "select-tab-4": "Select Tab 4",
+      "select-tab-5": "Select Tab 5",
+      "select-tab-6": "Select Tab 6",
+      "select-tab-7": "Select Tab 7",
+      "select-tab-8": "Select Tab 8",
+      "show-hidden": "Show Hidden",
+      "split-view": "Split View",
+      "switch-area": "Switch Area",
+      "toggle-preview": "Toggle Preview",
+      "toggle-selection": "Toggle Selection",
+      "toggle-sidebar": "Toggle Sidebar",
+      "up": "Up",
+      "validate": "Validate",
+      "zoom-in": "Zoom In",
+      "zoom-out": "Zoom Out"
+    },
+    "dialog": {
+      "title": "Keyboard Shortcuts"
+    },
+    "key": {
+      "backspace": "Backspace",
+      "enter": "Enter",
+      "numpad-enter": "Numpad Enter",
+      "page-down": "Page Down",
+      "page-up": "Page Up",
+      "space": "Space",
+      "tab": "Tab"
+    },
+    "keys": {
+      "ctrl-arrows": "Ctrl+Arrow keys",
+      "shift-arrows": "Shift+Arrow keys"
+    },
+    "row": {
+      "clear-selection": "Clear selection",
+      "close-tab-pane": "Close tab / close focused split pane",
+      "cycle-controls": "Next / previous control",
+      "cycle-pages": "Previous / next page",
+      "cycle-tabs": "Next / previous tab",
+      "duplicate-reopen-tab": "Duplicate tab / reopen closed tab",
+      "enter-folder": "Enter folder (List, Columns)",
+      "extend-selection": "Extend the selection",
+      "first-last-item": "First / last item",
+      "full-screen": "Full screen",
+      "go-to-tab": "Go to tab (9: last)",
+      "icon-size": "Icon size",
+      "item-menu": "Item menu",
+      "move-cursor": "Move the cursor",
+      "move-cursor-only": "Move the cursor without selecting",
+      "new-tab": "New tab",
+      "new-tab-window": "New tab / new window",
+      "open-new-tab": "Open folder in a new tab",
+      "open-new-window": "Open folder in a new window",
+      "open-other-pane": "Open folder in the other pane",
+      "open-tab-opposite": "Open folder in a new tab, opposite focus preference",
+      "parent-folder": "Parent folder",
+      "parent-folder-views": "Parent folder (List, Columns)",
+      "quit-close": "Quit / close window",
+      "return-to-list": "Return to the file list",
+      "search-files": "Search files",
+      "split-switch-pane": "Toggle split / switch pane",
+      "toggle-item": "Select or unselect the item under the cursor"
+    },
+    "section": {
+      "commands": "Commands",
+      "files": "Files and Folders",
+      "tabs-windows": "Tabs and Windows"
+    }
+  },
+  "sidebar": {
+    "bookmarks": {
+      "changed-externally": "Shared bookmarks changed in another application; reload before retrying.",
+      "changed-while-reading": "Shared bookmarks changed while reading; retry.",
+      "count-limit": "At most 256 bookmarks are supported.",
+      "default-label": "Folder",
+      "invalid-entry": "Invalid bookmark label, duplicate location or unsafe stored URI.",
+      "not-loaded": "Load shared bookmarks before editing.",
+      "not-regular-file": "Shared bookmarks must be a regular text file.",
+      "open-failed": "Cannot open shared bookmarks.",
+      "read-failed": "Cannot read shared bookmarks.",
+      "relative-path": "Expected absolute bookmark paths.",
+      "size-limit": "Shared bookmarks exceed the 256 KiB limit."
+    },
+    "drive": {
+      "eject": "Eject",
+      "not-mounted": "Not mounted",
+      "safely-remove": "Safely Remove",
+      "unmount": "Unmount",
+      "usage": "{free} free of {size} ({percent}% used)"
+    },
+    "drive-removal": {
+      "cancelled": "Drive removal cancelled.",
+      "confirm-hint": "Files on this drive will no longer be available.",
+      "confirm-title": "{action} “{name}”?",
+      "drive-changed": "This drive changed or is no longer available. Try again.",
+      "names-list": "{names} and {last}",
+      "not-removable": "This drive can no longer be removed."
+    },
+    "eject": {
+      "failed": "Could not eject the drive: {error}",
+      "files-open": "Could not eject the drive: files on it are still open.",
+      "in-use": "Could not eject the drive: it is in use by {users}."
+    },
+    "mount": {
+      "failed": "Could not mount the drive: {error}",
+      "open-action": "Mount and Open"
+    },
+    "pins": {
+      "reload-needed": "Reload valid pins before editing them.",
+      "saving": "Pins are being saved. Try again shortly."
+    },
+    "place": {
+      "desktop": "Desktop",
+      "documents": "Documents",
+      "downloads": "Downloads",
+      "folder": "Folder",
+      "home": "Home",
+      "music": "Music",
+      "pictures": "Pictures",
+      "projects": "Projects",
+      "public": "Public",
+      "templates": "Templates",
+      "trash": "Trash",
+      "videos": "Videos"
+    },
+    "places": {
+      "changed-externally": "Places changed in another application; review the updated list and retry.",
+      "item-tooltip": "Drag to move, or right-click for options",
+      "recent": "Recent",
+      "row-limit": "Places supports at most 268 rows; remove some bookmarks before adding more."
+    },
+    "recent": {
+      "clear-action": "Clear",
+      "clear-hint": "Every application's list of recently used files is cleared. The files themselves stay.",
+      "clear-title": "Clear Recent?",
+      "read-failed": "The recent files list could not be read: {error}",
+      "save-failed": "The recent files list could not be saved: {error}",
+      "write-failed": "The recent files list could not be written: {error}"
+    },
+    "resize": {
+      "tooltip": "Resize Places; Left/Right adjusts, Home resets"
+    },
+    "safe-remove": {
+      "failed": "Could not safely remove the drive: {error}",
+      "files-open": "Could not safely remove the drive: files on it are still open.",
+      "in-use": "Could not safely remove the drive: it is in use by {users}."
+    },
+    "section": {
+      "drives": "Drives",
+      "network": "Network",
+      "places": "Places",
+      "remote": "Remote",
+      "removable": "Removable"
+    },
+    "toggle": {
+      "hide": "Hide sidebar",
+      "show": "Show sidebar"
+    },
+    "tree": {
+      "cycle-blocked": "Folder cycle blocked",
+      "empty": "Empty",
+      "folders": "Folders",
+      "limit-reached": "Tree limit reached. Open this folder to continue.",
+      "loading": "Loading…",
+      "network": "Network",
+      "recent": "Recent"
+    },
+    "unmount": {
+      "failed": "Could not unmount the drive: {error}",
+      "files-open": "Could not unmount the drive: files on it are still open.",
+      "in-use": "Could not unmount the drive: it is in use by {users}."
+    }
+  },
+  "status-bar": {
+    "count": {
+      "hidden": "{count} hidden",
+      "items": "{count} item",
+      "items-plural": "{count} items",
+      "selected": "{count} selected"
+    },
+    "device": {
+      "locked": "Device locked or transfer disabled",
+      "unlock-hint": "Unlock your phone and select “File transfer” (MTP) in the USB settings."
+    },
+    "disk": {
+      "free": "{size} free"
+    },
+    "error": {
+      "pins-update": "Could not update pins: {error}",
+      "session-save": "Could not save session: {error}"
+    },
+    "folder": {
+      "empty": "This folder is empty",
+      "hidden-hint": "Hidden and backup files are not shown.",
+      "loading": "Loading folder…",
+      "loading-stopped": "Loading stopped.",
+      "no-visible": "No visible items",
+      "open-failed": "Could not open this folder",
+      "refresh-hint": "Refresh to update",
+      "trash-empty": "Trash is empty"
+    },
+    "network": {
+      "finding": "Finding network locations…",
+      "manual-hint": "You can still connect by entering a server address in the location bar.",
+      "none-found": "No network locations found",
+      "unavailable": "Network browsing unavailable"
+    },
+    "search": {
+      "in-progress": "Searching…",
+      "no-match": "No files or folders match “{query}”.",
+      "no-results": "No results",
+      "results": "{count} result",
+      "results-plural": "{count} results",
+      "stopped": "Search stopped",
+      "unsearched": "{count} folder could not be searched",
+      "unsearched-plural": "{count} folders could not be searched"
+    },
+    "size": {
+      "at-least": "at least {size}",
+      "at-least-files": "at least {size} in files",
+      "exceeds-limit": "file size exceeds limit",
+      "in-files": "{size} in files",
+      "reading": "reading file sizes…",
+      "unknown": "file size unknown"
+    },
+    "typeahead": {
+      "select": "Select: {text}"
+    }
+  },
+  "transfer": {
+    "busy": {
+      "creation": "Another creation is still finishing.",
+      "extraction": "Another extraction request is still finishing.",
+      "transfer": "Another file transfer is still finishing."
+    },
+    "clipboard": {
+      "duplicate-sources": "The file payload contains duplicate sources.",
+      "invalid-action": "Invalid file clipboard action.",
+      "invalid-data": "Invalid or oversized file clipboard data.",
+      "invalid-uri": "Invalid file URI in clipboard data.",
+      "no-uris": "The clipboard contains no file URIs.",
+      "not-representable": "The selection cannot be represented as file URIs.",
+      "selection-count": "Select between one and 4096 items.",
+      "selection-too-large": "The file selection exceeds the clipboard limit.",
+      "too-many-files": "Too many files in the clipboard data.",
+      "unescaped-uri": "File URIs must escape spaces and control characters.",
+      "unsupported-format": "Unsupported file clipboard format."
+    },
+    "conflict": {
+      "apply-all": "Apply to remaining conflicts of these types in this job",
+      "apply-all-folders": "Apply to remaining folder conflicts in this job",
+      "destination-gone": "The destination is unavailable. Close this dialog and try again.",
+      "existing-label": "Existing",
+      "incoming-label": "Incoming",
+      "keep-both": "Keep Both",
+      "kind-file": "File",
+      "kind-folder": "Folder",
+      "kind-item": "Item",
+      "merge": "Merge",
+      "merge-hint": "Merge keeps existing contents and asks about conflicting children. Replace removes the whole existing folder.",
+      "mtime-unknown": "Modification time unknown",
+      "replace": "Replace the existing item",
+      "replace-folder-hint": "Replace removes the existing folder and its contents.",
+      "replace-permanent": "Replace is permanent. Undo cannot restore the existing item.",
+      "replace-unavailable": "Folder replacement is unavailable. Keep both or skip this item.",
+      "replace-unavailable-short": "Folder replacement is unavailable; keep both or skip.",
+      "skip": "Skip",
+      "title": "Item Already Exists"
+    },
+    "copied-move": {
+      "cancelled": "Move reversal cancelled.",
+      "in-use": "Another reversal is using this Move history.",
+      "incomplete": "Move reversal is incomplete.",
+      "inspect-both": "Inspect source {source} and destination {destination}",
+      "inspect-retained": "Inspect retained item: {path}",
+      "inspect-staging": "The source was restored; inspect its private staging folder.",
+      "metadata-lost": "The original filesystem cannot preserve some copied metadata.",
+      "mixed-no-proof": "This mixed Move destination dependency has no proof.",
+      "mixed-roots-overlap": "Mixed Move history requires independent selected roots.",
+      "name-occupied": "A copied Move return name is occupied.",
+      "no-retention-root": "Dependent Move history has no retention root.",
+      "parent-changed": "A copied Move containing folder changed.",
+      "proof-incomplete": "The copied Move proof is incomplete.",
+      "publish-incomplete": "Copied Move publication is incomplete.",
+      "retained-parent-changed": "A retained copied Move parent changed.",
+      "retention-mount": "Dependent Move history requires a common retention mount.",
+      "retention-nested": "Move retention cannot travel inside a moved ancestor.",
+      "roots-overlap": "Copied Move history requires independent source and destination roots.",
+      "source-proof-incomplete": "The restored Move source proof is incomplete.",
+      "source-unverified": "The restored Move sources could not be verified.",
+      "stale": "Copied Move history is stale.",
+      "stopped-early": "Move reversal stopped before copied items.",
+      "unavailable-incomplete": "Move history is unavailable after incomplete reversal.",
+      "unconfirmed": "The destination reversal could not be confirmed."
+    },
+    "copy": {
+      "ancestry-too-deep": "The folder ancestry is too deep.",
+      "cancelled": "Transfer cancelled.",
+      "clean-temp-folder": "Could not clean temporary folder",
+      "clean-temp-item": "Could not clean temporary item",
+      "clone-failed": "Could not clone source",
+      "close-failed": "Could not close copied file",
+      "copy-failed": "Could not copy source",
+      "crosses-mount": "Cannot remove items across a mount boundary.",
+      "inspect-failed": "Could not inspect item",
+      "inspect-parent-failed": "Could not inspect parent folder",
+      "link-metadata-failed": "Could not preserve link metadata",
+      "merge-limit": "The merge exceeds its 16384-item limit. Select smaller folders.",
+      "metadata-failed": "Could not preserve file metadata",
+      "mkdir-failed": "Could not create destination folder",
+      "open-failed": "Could not open item",
+      "read-failed": "Could not read source",
+      "read-folder-failed": "Could not read folder",
+      "readlink-failed": "Could not read symbolic link",
+      "remove-source-failed": "Could not remove copied source",
+      "size-mismatch": "The copied file size does not match the source.",
+      "source-changed": "The source changed during the transfer.",
+      "source-folder-changed": "The source folder changed.",
+      "special-file": "Special files cannot be transferred.",
+      "symlink-failed": "Could not copy symbolic link",
+      "symlink-too-long": "The symbolic link is too long.",
+      "sync-failed": "Could not synchronize copied data",
+      "tree-too-deep": "The folder tree is too deep.",
+      "write-failed": "Could not write destination",
+      "write-stalled": "The destination stopped accepting data.",
+      "xattr-read-failed": "Could not read file attribute",
+      "xattr-too-large": "A file attribute is too large.",
+      "xattr-write-failed": "Could not preserve file attributes",
+      "xattrs-changed": "File attributes changed",
+      "xattrs-invalid": "Invalid file attributes.",
+      "xattrs-read-failed": "Could not read file attributes",
+      "xattrs-too-large": "File attributes are too large."
+    },
+    "copy-undo": {
+      "cancelled": "Copy reversal cancelled.",
+      "child-parent-mismatch": "An earlier child belongs to a different parent.",
+      "crosses-mount": "Copy history cannot cross a mounted subtree.",
+      "earlier-unverified": "Earlier copy results cannot be verified.",
+      "folder-changed": "The copied folder's contents changed.",
+      "in-use": "Another copy reversal is already using this history.",
+      "inspect-adjacent": "Also inspect adjacent .luciole-create-* folders for retained items.",
+      "inspect-copy": "Inspect retained copy: {path}",
+      "inspect-copy-private": "The copy returned, but inspect its private folder: {path}",
+      "inspect-item-private": "The item returned, but inspect its private folder: {path}",
+      "inspect-retained": "Inspect retained item: {path}",
+      "invalid-ancestor": "Invalid ancestor transfer history.",
+      "invalid-child": "Invalid earlier child copy.",
+      "invalid-merge": "Invalid merged-folder history.",
+      "invalid-overlap": "Invalid overlapping copy destination.",
+      "invalid-repeat": "Invalid repeated copy destination.",
+      "invalid-restore": "Invalid retained-item restoration.",
+      "invalid-storage": "Invalid retained-item storage.",
+      "item-changed": "The copied item or its contents changed. Copy history is no longer valid.",
+      "item-fallback": "Item",
+      "merge-new-entries": "New source entries remain in a merged folder.",
+      "mixed-jobs": "Copy history belongs to different jobs.",
+      "name-occupied": "The destination name is occupied: {name}.",
+      "non-native": "Copy history requires native folders.",
+      "not-attempted": "Not attempted after copy reversal stopped.",
+      "parent-changed": "The containing folder changed. Copy history is no longer valid.",
+      "parent-not-rebuilt": "The retained parent could not be fully reconstructed.",
+      "planned-parent-changed": "The planned containing folder changed.",
+      "private-not-removed": "The private folder could not be removed.",
+      "repeat-version-missing": "A repeated destination does not contain the recorded version.",
+      "replaced-no-proof": "A replaced parent has no retained folder proof.",
+      "retained-incomplete": "Copy retained after incomplete reversal.",
+      "retained-inspect-error": "Retained item needs inspection at {path}: {error}",
+      "retained-recovery": "An incomplete reversal retained this item for recovery.",
+      "retained-unverified": "The retained item could not be verified.",
+      "special-file": "Copy history does not support special files.",
+      "stale": "The copy history entry is stale.",
+      "tree-limit": "Copy history exceeds its tree limit.",
+      "unconfirmed": "Copy reversal could not be confirmed. Inspect the destination."
+    },
+    "drop-menu": {
+      "cancel-shortcut": "Esc",
+      "copy": "Copy Here",
+      "extract": "Extract Here",
+      "link": "Create Link Here",
+      "link-plural": "Create Links Here",
+      "move": "Move Here",
+      "move-new-folder": "Move into New Folder…",
+      "new-folder-name": "New Folder"
+    },
+    "error": {
+      "camera-target": "Files cannot be copied onto cameras.",
+      "clipboard-files": "The clipboard changed or its file data could not be read.",
+      "clipboard-image": "The clipboard changed or its image data could not be read.",
+      "create-folder": "Could not create the folder.",
+      "destination-gone": "The destination folder is no longer available.",
+      "device-source": "Files from phones and cameras can only be copied or moved into local folders.",
+      "phone-no-storage": "Open a storage on the phone first.",
+      "phone-target": "Only files from this computer or the same phone can be copied onto a phone.",
+      "prepare-destination": "Could not prepare the destination.",
+      "request-extraction": "Could not request extraction: {error}",
+      "trash-move-start": "Could not start moving the items out of Trash.",
+      "trash-source": "Move items directly from Trash into a local folder.",
+      "unsupported-location": "File transfers require supported local, device or mounted remote locations outside Trash."
+    },
+    "history-tree": {
+      "cancelled": "Transfer history capture cancelled.",
+      "limit-exceeded": "Combined transfer history exceeds its tree limit.",
+      "overlap-changed": "Overlapping transfer results changed during the job."
+    },
+    "merge": {
+      "cancelled": "Merge cancelled. Completed child transfers remain applied.",
+      "folders-only": "Only two actual folders can be merged.",
+      "limit": "The merge exceeds 16384 items or 256 folder levels. Select smaller folders.",
+      "new-entries": "New source entries remain; they were not included in this merge.",
+      "related-folders": "Related or identical folders cannot be merged.",
+      "summary": "Merge: {done} completed, {failed} failed/partial, {skipped} skipped, {cancelled} cancelled."
+    },
+    "move-sequence": {
+      "cancelled": "Move history validation cancelled.",
+      "no-ancestor-proof": "An earlier moved folder has no ancestor history proof.",
+      "tree-limit": "Move ancestor history exceeds its tree limit."
+    },
+    "move-undo": {
+      "ancestor-no-history": "This ancestor replacement cannot supply Move history.",
+      "cancelled": "Move reversal cancelled.",
+      "data-in-use": "Retained move data is in use.",
+      "folder-changed": "The moved folder changed during validation.",
+      "future-parent-changed": "A future Move parent changed.",
+      "in-use": "Another move reversal is using this history.",
+      "incoming-changed": "The incoming move changed during replacement. Inspect both locations.",
+      "inspect-retained": "Inspect retained item: {path}",
+      "invalid-name": "Invalid move history name.",
+      "invalid-native": "Invalid native move history.",
+      "item-changed": "The item changed during move reversal. Inspect the reported locations.",
+      "item-fallback": "Item",
+      "merge-in-use": "Retained merge data is in use.",
+      "merge-mixed-jobs": "Merge history belongs to different jobs.",
+      "merge-name-occupied": "A merged source folder's return name is occupied.",
+      "merge-unconfirmed": "Merge reversal could not be confirmed. Inspect the source and adjacent retained folders.",
+      "mixed-ancestor": "Mixed ancestor replacement history is unavailable.",
+      "mixed-jobs": "Move history belongs to different jobs.",
+      "mixed-parent": "Mixed parent replacement history is unavailable.",
+      "name-occupied": "The return name is occupied: {name}.",
+      "non-native": "Move history requires native containing folders.",
+      "not-attempted": "Not attempted after move reversal stopped.",
+      "overlap-no-proof": "An overlapping moved folder has no content proof.",
+      "parent-changed": "A containing folder changed. Move history is no longer valid.",
+      "repeat-version-lost": "A repeated move destination lost its previous version.",
+      "retained-changed": "The retained incoming move changed.",
+      "source-parent-changed": "The retained source parent changed.",
+      "stale": "The move history entry is stale.",
+      "unavailable": "Move history is unavailable.",
+      "unconfirmed": "Move reversal could not be confirmed. Inspect both reported locations."
+    },
+    "pacing": {
+      "cancel-cleanup-failed": "Cancelled transfer staging cleanup failed at {path}: {error}",
+      "clean-temp-folder": "Could not clean temporary folder",
+      "clean-temp-item": "Could not clean temporary item",
+      "close-cleanup-failed": "Close failed ({close}); cleanup failed ({cleanup})",
+      "close-failed": "Close failed: {error}",
+      "offset-limit": "File offset exceeds range limit.",
+      "private-changed": "The private transfer folder changed.",
+      "private-crossed-fs": "The private transfer folder crossed a filesystem boundary.",
+      "private-sub-changed": "A private transfer subfolder changed during cleanup.",
+      "private-too-deep": "The private transfer folder is too deep.",
+      "remove-staging": "Could not remove staging folder",
+      "sync-failed": "Could not synchronize copied file: {error}",
+      "write-failed": "Could not write data to destination: {error}"
+    },
+    "provider": {
+      "admin-unidentifiable": "The administrator provider cannot identify this folder.",
+      "cancelled": "Transfer cancelled.",
+      "cleanup-too-deep": "Staging cleanup depth exceeded.",
+      "conflict-unavailable": "The selected conflict action is unavailable.",
+      "contents-changed": "Folder contents changed during the transfer.",
+      "copy-incomplete": "The provider did not report a complete copy.",
+      "depth-limit": "The transfer folder depth limit was reached.",
+      "destination-changed": "The destination folder changed during the download.",
+      "destination-contains-source": "A destination folder contains a selected source.",
+      "destination-publish-changed": "The destination folder changed during publication.",
+      "device-publication-uncertain": "The device destination may be incomplete. Inspect {path} before retrying.",
+      "device-source": "Files from phones and cameras can only be copied or moved into local folders.",
+      "device-source-protected": "This device item cannot be removed from its original location.",
+      "device-symlink": "Symbolic links cannot be transferred onto an MTP device.",
+      "empty-folder-remains": "An empty folder remains at {path}",
+      "entry-limit": "The transfer entry limit was reached.",
+      "failed": "Provider operation failed.",
+      "folder-entry-limit": "The folder exceeds the transfer entry limit.",
+      "into-itself": "A folder cannot be placed inside itself.",
+      "invalid-name": "Invalid provider filename.",
+      "item-changed": "An item changed during the transfer.",
+      "job-title": "Transfer",
+      "leftovers-remain": "Previous or temporary items remain in {path}",
+      "merge-source-remains": "Some items were copied; the original merge source remains.",
+      "name-not-smb": "This name cannot be represented on an SMB share. The original name was retained.",
+      "name-not-utf8": "This destination requires UTF-8 filenames. The original name was retained.",
+      "no-free-name": "No unused destination filename was found.",
+      "not-folder": "The destination is not a folder.",
+      "partial-contents": "Some folder contents were not transferred.",
+      "previous-changed": "The previous destination changed during publication.",
+      "previous-remains": "The previous destination remains in {path}",
+      "publish-failed": "Could not publish downloaded item",
+      "publish-previous-remains": "Publication failed; the previous destination remains in {path}",
+      "read-only": "The destination is read-only.",
+      "replacement-remains": "Replacement data remains for inspection at {path}",
+      "root-source": "A filesystem root cannot be transferred.",
+      "size-limit": "The transfer exceeds the folder depth or entry limit.",
+      "special-file": "Special files cannot be transferred.",
+      "staging-changed": "The download staging folder changed.",
+      "staging-cleanup-failed": "Download staging cleanup could not be completed. Inspect {path}",
+      "staging-remains": "Staging data remains in {path}",
+      "symlink-failed": "Could not create symbolic link",
+      "symlink-namespace": "Symbolic links require the same local or SFTP server namespace.",
+      "too-many-sources": "Too many transfer sources.",
+      "unsupported-location": "This transfer requires supported local, device or mounted remote locations."
+    },
+    "provider-item": {
+      "cancelled": "Operation cancelled.",
+      "changed": "The item changed. Reopen this action.",
+      "contains-mount": "Cannot permanently delete a folder containing a mount point.",
+      "cycle": "The folder contains a filesystem cycle.",
+      "delete-denied": "The provider does not allow deleting this item.",
+      "invalid-name": "The provider returned an invalid filename.",
+      "not-folder": "The destination is not a folder.",
+      "replaced": "The item was moved or replaced. Reopen this action.",
+      "root-rename": "The filesystem root cannot be renamed.",
+      "temp-remains": "Temporary data remains at {path}",
+      "temp-unidentified": "The temporary file could not be identified.",
+      "unidentifiable": "The provider cannot identify this item safely."
+    },
+    "remote-proof": {
+      "cancelled": "Remote copy history cancelled.",
+      "content-limit": "Remote copy history exceeds its content-proof limit.",
+      "contents-changed": "The remote copy contents changed. History is no longer valid.",
+      "file-changed": "The remote file changed while being checked.",
+      "file-grew": "The remote file grew while being checked.",
+      "metadata-changed": "The remote copy or its metadata changed.",
+      "special-file": "Remote copy history does not support special files.",
+      "symlink-unverifiable": "The provider cannot verify symbolic-link contents.",
+      "tree-limit": "Remote copy history exceeds its tree limit.",
+      "unknown-entries": "Unknown entries remain in remote history storage.",
+      "unrecorded-entries": "The remote folder contains unrecorded entries."
+    },
+    "remote-undo": {
+      "binding-unconfirmed": "History folder binding creation was not confirmed.",
+      "binding-unrecorded": "A history folder binding contains unrecorded data.",
+      "child-changed": "The copied child changed since merge preparation.",
+      "child-outside-merge": "The copied child is outside the Move merge source.",
+      "in-use": "Another remote reversal is using this history.",
+      "inspect-anchor": "Inspect {path} and {anchor}",
+      "inspect-binding": "Inspect {original}, {target} and {anchor}, with folder binding {binding}",
+      "inspect-history": "Inspect remote history at {path}",
+      "inspect-history-binding": "Inspect remote history at {path} and {binding}",
+      "inspect-paths": "Inspect {original}, {target} and {anchor}",
+      "local-incomplete": "Local copy history is incomplete.",
+      "local-parent-changed": "A local copy history containing folder changed.",
+      "local-unknown-entries": "Local copy history contains unknown entries.",
+      "local-unverified-kept": "Unverified local history data was preserved.",
+      "marker-changed": "Remote history marker changed.",
+      "marker-incomplete": "Remote history marker write was incomplete.",
+      "merge-differs": "Copied contents differ from the retained merge source.",
+      "merge-no-original": "Move merge history requires an original folder.",
+      "merge-not-retained": "The original merge source cannot be retained.",
+      "merge-parent-changed": "A merge destination containing folder changed.",
+      "merge-paths-overlap": "A Move merge requires independent paths in one server namespace.",
+      "merge-proof-missing": "The Move merge source proof is unavailable.",
+      "merge-source-missing": "The Move merge's original source is unavailable.",
+      "move-in-use": "Another remote reversal is using this Move history.",
+      "move-namespace": "Move history requires one local or SFTP namespace.",
+      "move-not-attempted": "Not attempted after remote Move reversal stopped.",
+      "move-overlap-effects": "Overlapping remote Move effects cannot supply history.",
+      "move-proof-incomplete": "The remote Move proof is incomplete.",
+      "move-proof-missing": "The original Move proof is unavailable.",
+      "move-self-overlap": "A remote Move overlaps itself.",
+      "move-stale": "Remote Move history is stale.",
+      "moved-parent-changed": "A moved item's original containing folder changed.",
+      "name-occupied": "The remote destination name is occupied: {path}",
+      "no-parent": "Remote copy history requires a containing folder.",
+      "no-private-storage": "The provider cannot create private copy history storage.",
+      "not-attempted": "Not attempted after remote reversal stopped.",
+      "overwritten-lost": "The overwritten destination was not retained.",
+      "parent-changed": "A remote copy containing folder changed.",
+      "publish-failed": "Copy history could not publish its retained data.",
+      "publish-wrong-name": "Copy history published at an unexpected name.",
+      "restored-changed": "The restored provider data changed.",
+      "retained-differs": "Retained copy contents differ from the captured provider data.",
+      "retained-incomplete": "Incomplete remote reversal retained data for inspection.",
+      "selection-no-history": "The remote copy selection cannot supply history.",
+      "source-differs": "The moved source differs from the staged data.",
+      "stale": "Remote copy history is stale.",
+      "storage-changed": "Remote history storage changed.",
+      "storage-unconfirmed": "Remote history storage creation was not confirmed.",
+      "unbounded-parent": "Remote copy history requires bounded containing folders.",
+      "unknown-entries": "Remote history contains unknown entries.",
+      "unrecorded-kept": "Unrecorded remote history data was preserved.",
+      "unverified-remains": "Unverified data remains in remote history storage."
+    },
+    "result": {
+      "copied": "Copied",
+      "deleted": "Deleted",
+      "invalid-location": "[invalid location]",
+      "linked": "Linked",
+      "moved": "Moved",
+      "partial": "Partial",
+      "retry-available": "(retry available)",
+      "title": "Transfer results",
+      "truncated": "Report truncated."
+    },
+    "service": {
+      "ancestry-too-deep": "The folder ancestry is too deep.",
+      "cancelled": "Transfer cancelled.",
+      "copy-non-native": "Copy history requires a native destination.",
+      "history-name-inexact": "History requires an exact destination item name.",
+      "history-name-occupied": "The history destination name is occupied: {path}",
+      "inspect-retained": "Inspect retained item: {path}",
+      "item-retained": "Retained item for inspection: {path}",
+      "merge-non-native": "Merge-container history requires a native source parent.",
+      "move-history-missing": "Move history is unavailable.",
+      "move-non-native": "Move history requires a native destination.",
+      "previous-retained": "Previous destination retained for inspection: {path}",
+      "remote-destination": "Transfers to remote folders are not supported yet.",
+      "remote-source": "Transfers from remote locations are not supported yet.",
+      "root-source": "The filesystem root cannot be transferred.",
+      "undo-incomplete": "Undo is unavailable for this incomplete operation.",
+      "undo-incomplete-move": "Undo is unavailable for this incomplete move."
+    },
+    "staging": {
+      "cancel-sources-kept": "The copy completed; cancellation left source items in place.",
+      "cancelled": "Transfer cancelled.",
+      "cancelled-partial": "Transfer cancelled. Completed child transfers remain applied.",
+      "cleanup-incomplete": "The destination was created, but transfer cleanup is incomplete: {error}",
+      "destination-changed": "The destination folder changed.",
+      "destination-changed-retry": "The destination folder changed. Start a new transfer.",
+      "destination-replaced": "The destination folder moved or was replaced. Start a new transfer.",
+      "exchange-failed": "Could not exchange moved item",
+      "inspect-exchanged": "Inspect both the destination and original source name for the exchanged items.",
+      "inspect-failed": "Could not inspect destination",
+      "into-itself": "A folder cannot be placed inside itself.",
+      "leftovers-remain": "Previous or temporary items remain in {name} in the destination.",
+      "move-failed": "Could not move item",
+      "not-attempted": "Not attempted.",
+      "numbered-too-long": "The numbered filename would be too long.",
+      "parent-replaced": "The source parent moved or was replaced.",
+      "place-failed": "Could not place item in destination",
+      "prepare-failed": "Could not prepare destination",
+      "previous-retained": "The previous destination changed and was retained in {name}",
+      "rclone-copy-only": "Only regular files and folders can be copied to an rclone mount. Use Copy and verify the upload before removing originals.",
+      "rclone-partial": "{error} Check {path} for incomplete files.",
+      "rclone-replace": "This rclone mount cannot safely replace existing items. Choose Keep Both or Skip.",
+      "remove-merged-failed": "Could not remove empty merged source folder",
+      "remove-staging-failed": "Could not remove staging before merging: {name}",
+      "replace-removes-source": "Replacement would remove the transfer source.",
+      "replace-unsupported": "This filesystem cannot safely replace existing items. Choose Keep Both or Skip.",
+      "source-changed": "The source folder changed.",
+      "source-replaced": "The source folder moved or was replaced.",
+      "special-file": "Special files cannot be transferred.",
+      "symlink-failed": "Could not create symbolic link",
+      "xattrs-unsupported": "The destination does not support some extended attributes."
+    },
+    "toast": {
+      "copied": "{count} item copied",
+      "copied-plural": "{count} items copied",
+      "extraction-requested": "Extraction requested in the source application.",
+      "linked": "{count} item linked",
+      "linked-plural": "{count} items linked",
+      "moved": "{count} item moved",
+      "moved-plural": "{count} items moved",
+      "redone": "{count} item redone.",
+      "redone-plural": "{count} items redone.",
+      "undone": "{count} item undone.",
+      "undone-plural": "{count} items undone."
+    }
+  },
+  "trash": {
+    "busy": {
+      "deletion": "Another deletion is still finishing.",
+      "operation": "Another file operation is still finishing.",
+      "trash": "Another Trash operation is still finishing."
+    },
+    "confirm": {
+      "delete": "Delete",
+      "message-many": "These items will be permanently deleted. This cannot be undone.",
+      "message-one": "This item will be permanently deleted. This cannot be undone.",
+      "title-items": "Delete {count} item?",
+      "title-items-plural": "Delete {count} items?",
+      "title-named": "Delete “{name}”?",
+      "unavailable-many": "Trash is not available for these items. Delete them permanently? This cannot be undone.",
+      "unavailable-one": "Trash is not available for this item. Delete it permanently? This cannot be undone."
+    },
+    "count": {
+      "cancelled": "{count} cancelled",
+      "failed": "{count} failed",
+      "skipped": "{count} skipped",
+      "unconfirmed": "{count} could not be confirmed"
+    },
+    "delete": {
+      "automount-unverified": "Could not verify automount boundaries for the folder being deleted.",
+      "configured-automount": "Cannot permanently delete a folder containing the configured automount at {path}.",
+      "contains-automount": "Cannot delete a folder containing an automount.",
+      "contains-mount": "Cannot permanently delete a folder containing a mount point.",
+      "invalid-selection": "Select distinct items from a supported folder.",
+      "item-changed": "The item changed after confirmation. Select it again.",
+      "item-changed-prepared": "The item changed after confirmation was prepared. Select it again before deleting it.",
+      "item-failed": "Could not delete item",
+      "selection-changed": "The selected item changed. Select it again before deleting it.",
+      "unconfirmed": "Could not confirm deletion."
+    },
+    "empty": {
+      "already-empty": "Trash is already empty.",
+      "confirm": "Empty Trash",
+      "message": "Permanently delete {count} item and their contents? This cannot be undone.",
+      "message-plural": "Permanently delete {count} items and their contents? This cannot be undone.",
+      "title": "Empty Trash?"
+    },
+    "error": {
+      "delete-failed": "Could not delete selected items: {error}",
+      "delete-start-failed": "Could not start deleting the selection.",
+      "empty-failed": "Could not empty Trash: {error}",
+      "move-failed": "Could not move to Trash: {error}",
+      "not-trashable": "This selection cannot be moved to Trash right now.",
+      "prepare-failed": "Could not prepare deletion: {error}",
+      "read-failed": "Could not read Trash: {error}",
+      "restore-failed": "Could not restore from Trash: {error}",
+      "restore-start-failed": "Could not start restoring the selection."
+    },
+    "history": {
+      "item-changed": "An item or its folder changed. This action can no longer be undone or redone.",
+      "item-missing": "The item could not be found in Trash.",
+      "name-taken": "“{name}” already exists in the original folder. Move or rename it, then try again."
+    },
+    "listing": {
+      "incomplete": "Could not finish reading Trash.",
+      "invalid-item": "The trash service returned an invalid item.",
+      "item-unreadable": "Could not read the item.",
+      "outside-trash": "The trash service returned an item outside Trash.",
+      "unidentifiable": "The trash service cannot identify these items safely.",
+      "unreadable": "Could not read Trash."
+    },
+    "move": {
+      "failed": "Could not move the item to Trash.",
+      "invalid-selection": "The Trash selection contains an invalid or repeated item.",
+      "item-replaced": "The item was replaced or moved. Select it again.",
+      "non-native": "Trash requires native items from the expected containing folders.",
+      "overlapping-items": "The Trash selection contains overlapping items.",
+      "parent-changed": "The containing folder changed. Select the items again.",
+      "record-remains": "The item was restored, but its Trash record could not be removed.",
+      "remote-unsupported": "Moving remote items to Trash is not supported yet."
+    },
+    "receipt": {
+      "item": "Item"
+    },
+    "restore": {
+      "destination-changed": "The destination folder changed. The item was left in Trash.",
+      "destination-unavailable": "The destination folder is unavailable.",
+      "item": "Item",
+      "item-changed": "The selected item changed. It was left in Trash.",
+      "move-unconfirmed": "Could not confirm the move.",
+      "name-too-long": "The renamed file name would be too long.",
+      "no-destination-name": "The item has no usable destination name.",
+      "no-folder-replace": "Folder replacement is unavailable. Keep both or skip the item.",
+      "no-original": "This item has no usable original location.",
+      "original-unavailable": "The original folder is unavailable.",
+      "repeated-item": "The restore selection contains a repeated item.",
+      "too-many-collisions": "Too many name collisions. The item was left in Trash.",
+      "unconfirmed": "Could not confirm restoration."
+    },
+    "size": {
+      "at-least": "Size: at least {size}",
+      "calculating": "Size: calculating…",
+      "unavailable": "Size unavailable",
+      "value": "Size: {size}"
+    },
+    "status": {
+      "preparing-deletion": "Preparing deletion…",
+      "reading": "Reading Trash…"
+    },
+    "toast": {
+      "deleted": "{count} item permanently deleted",
+      "deleted-plural": "{count} items permanently deleted",
+      "move-cancelled": "Move to Trash cancelled.",
+      "moved-out": "{count} item moved out of Trash",
+      "moved-out-plural": "{count} items moved out of Trash",
+      "restore-cancelled": "Restoring from Trash cancelled.",
+      "restored": "{count} item restored",
+      "restored-plural": "{count} items restored",
+      "trashed": "{count} item moved to Trash",
+      "trashed-plural": "{count} items moved to Trash"
+    }
+  },
+  "view": {
+    "column": {
+      "resize-tooltip": "Resize column; Left/Right adjusts, Home resets"
+    },
+    "error": {
+      "clipboard-limit": "The selected paths exceed the clipboard text limit.",
+      "copy-failed": "The file selection could not be copied to the clipboard.",
+      "open-failed": "Could not open the file: {error}"
+    },
+    "group": {
+      "future": "Future",
+      "last-month": "Last Month",
+      "last-week": "Last Week",
+      "older": "Older",
+      "pending": "Loading Metadata",
+      "this-month": "Earlier This Month",
+      "this-week": "Earlier This Week",
+      "today": "Today",
+      "unknown-date": "Unknown Date",
+      "yesterday": "Yesterday"
+    },
+    "menu": {
+      "new-folder": "New Folder…",
+      "parent-folder": "Parent folder",
+      "selection-changed": "The selection changed. Open the menu again.",
+      "this-folder": "This folder"
+    },
+    "mode": {
+      "column": "Column view",
+      "grid": "Grid view",
+      "list": "List view"
+    },
+    "month": {
+      "apr": "Apr",
+      "aug": "Aug",
+      "dec": "Dec",
+      "feb": "Feb",
+      "jan": "Jan",
+      "jul": "Jul",
+      "jun": "Jun",
+      "mar": "Mar",
+      "may": "May",
+      "nov": "Nov",
+      "oct": "Oct",
+      "sep": "Sep"
+    },
+    "options": {
+      "tooltip": "View options: {field}, {direction}"
+    },
+    "pane": {
+      "close": "Close pane"
+    },
+    "placeholder": {
+      "device-locked": "Device locked or transfer disabled",
+      "empty-folder": "This folder is empty",
+      "finding-network": "Finding network locations…",
+      "loading": "Loading…",
+      "no-network": "No network locations found"
+    },
+    "select-pattern": {
+      "confirm": "Select",
+      "field": "Pattern",
+      "hint": "Use * for any text and ? for one character. Matches visible names, ignoring case.",
+      "progress": "Selecting…",
+      "title": "Select by Pattern"
+    },
+    "sort": {
+      "a-to-z": "A to Z",
+      "folders-first": "Folders first",
+      "hidden-last": "Hidden last",
+      "largest-first": "largest first",
+      "newest-first": "newest first",
+      "oldest-first": "oldest first",
+      "smallest-first": "smallest first",
+      "title": "Sort files",
+      "z-to-a": "Z to A"
+    },
+    "time": {
+      "am": "{time} AM",
+      "days-ago": "{count} day ago",
+      "days-ago-plural": "{count} days ago",
+      "hours-ago": "{count} hour ago",
+      "hours-ago-plural": "{count} hours ago",
+      "just-now": "Just now",
+      "minutes-ago": "{count} minute ago",
+      "minutes-ago-plural": "{count} minutes ago",
+      "month-day": "{month} {day}",
+      "month-day-time": "{month} {day}, {time}",
+      "month-day-year": "{month} {day}, {year}",
+      "months-ago": "{count} month ago",
+      "months-ago-plural": "{count} months ago",
+      "pm": "{time} PM",
+      "today": "Today, {time}",
+      "today-only": "Today",
+      "weeks-ago": "{count} week ago",
+      "weeks-ago-plural": "{count} weeks ago",
+      "years-ago": "{count} year ago",
+      "years-ago-plural": "{count} years ago",
+      "yesterday": "Yesterday, {time}",
+      "yesterday-only": "Yesterday"
+    }
+  }
+}
