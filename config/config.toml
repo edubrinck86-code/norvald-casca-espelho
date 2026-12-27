@@ -3,6 +3,7 @@
 # Conferir: umbriel config validate. Vale ao salvar.
 
 [general]
+autostart = ["claude-desktop"]
 show_cheatsheet = false
 focus_on_activate = true
 

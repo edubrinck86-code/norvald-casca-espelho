@@ -1,0 +1,15 @@
+[Unit]
+Description=Norvald: a tela do Mac repete a principal
+PartOf=umbriel-session.target
+After=umbriel.service
+# sem a externa o wl-mirror sai; tenta de novo até o cabo voltar
+StartLimitIntervalSec=0
+
+[Service]
+Environment=WL_MIRROR_MAX_FPS=20
+ExecStart=%h/.local/bin/wl-mirror -b screencopy --scaling fit --fullscreen-output eDP-1 HDMI-A-2
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=umbriel-session.target
